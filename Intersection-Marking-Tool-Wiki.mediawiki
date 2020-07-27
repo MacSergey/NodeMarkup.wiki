@@ -2,31 +2,31 @@
 
 
 Overview
-•	This mod allows you to quickly create road markings at intersections. It is for looks ONLY and WILL NOT tell your traffic where to go.
-•	Harmony 2.0 is a required dependency for the mod to work
-•	This tool can be disabled or unsubscribed at any time without breaking saved games
-o	NOTE:  If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings.  These are NOT recoverable EVEN IF the mod is reenabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
-•	The markings are procedural and will be automatically redrawn when you edit the intersection. 
-•	The markings are not considered objects by the game so there is no impact on Game Limits.
+* This mod allows you to quickly create road markings at intersections. It is for looks ONLY and WILL NOT tell your traffic where to go.
+* Harmony 2.0 is a required dependency for the mod to work
+* This tool can be disabled or unsubscribed at any time without breaking saved game
+* NOTE:  If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings.  These are NOT recoverable EVEN IF the mod is reenabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
+* The markings are procedural and will be automatically redrawn when you edit the intersection. 
+* The markings are not considered objects by the game so there is no impact on Game Limits.
 
 How Do I Open This?
-•	Open the Roads menu and press the unique button under the Road Toolbox on the left
-•	Use the default shortcut Ctrl + L (This is remappable if needed in the Options menu)
-•	After choosing your preferred method above highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It!.) Once selected a menu will open
+Open the Roads menu and press the unique button under the Road Toolbox on the left
+Use the default shortcut Ctrl + L (This is remappable if needed in the Options menu)
+After choosing your preferred method above highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It!.) Once selected a menu will open
 
 How Do I Close This?
-•	Right Clicking will back out of an individual intersection if clicked once.  This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
-•	Pressing the button while in the Roads menu will exit the tool completely 
-•	Pressing Escape while in the Roads menu will exit the tool and Roads menu both.
+Right Clicking will back out of an individual intersection if clicked once.  This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
+Pressing the button while in the Roads menu will exit the tool completely 
+Pressing Escape while in the Roads menu will exit the tool and Roads menu both.
 
 The Menu:
 There are 3 tabs:
-•	Points
-o	This shows all available marking points for the selected intersection. The marking end points are automatically detected based on the lanes of the road. 
-•	Lines
-o	This shows all lines you have created at the selected intersection
-•	Templates
-o	This shows all templates you have created and which templates you have set as defaults for the 4 different line styles
+Points
+This shows all available marking points for the selected intersection. The marking end points are automatically detected based on the lanes of the road. 
+Lines
+This shows all lines you have created at the selected intersection
+Templates
+This shows all templates you have created and which templates you have set as defaults for the 4 different line styles
 
 What’s Included:
 •	Dashed line (default) 
