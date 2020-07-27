@@ -1,14 +1,5 @@
 ### Under Construction
 
-
-Overview
-* This mod allows you to quickly create road markings at intersections. It is for looks ONLY and WILL NOT tell your traffic where to go.
-* Harmony 2.0 is a required dependency for the mod to work
-* This tool can be disabled or unsubscribed at any time without breaking saved game
-     * NOTE:  If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings.  These are NOT recoverable EVEN IF the mod is reenabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
-* The markings are procedural and will be automatically redrawn when you edit the intersection. 
-* The markings are not considered objects by the game so there is no impact on Game Limits.
-
 How Do I Open This?
 * Open the Roads menu and press the unique button under the Road Toolbox on the left
 * Use the default shortcut Ctrl + L (This is remappable if needed in the Options menu)
