@@ -3,10 +3,10 @@
 How Do I Open This?
 * Open the Roads menu and press the unique button under the Road Toolbox on the left
 * Use the default shortcut Ctrl + L (This is remappable if needed in the Options menu)
-* After choosing your preferred method above highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It!.) Once selected a menu will open
+After choosing your preferred method above highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It!.) Once selected a menu will open
 
 How Do I Close This?
-* Right Clicking will back out of an individual intersection if clicked once.  This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
+* Right Clicking will back out of any current menu of IMT.  This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
 * Pressing the button while in the Roads menu will exit the tool completely 
 * Pressing Escape while in the Roads menu will exit the tool and Roads menu both.
 
