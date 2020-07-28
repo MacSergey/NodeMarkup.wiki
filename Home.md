@@ -2,7 +2,7 @@
 
 #                                                                      **Overview**
 
-* This City Skylines mod allows you to quickly create road markings at intersections. 
+* This Cities Skylines mod allows you to quickly create road markings at intersections. 
 * It is **ONLY** for looks and detailing and _**WILL NOT**_ tell your traffic where to go.  If you want to control the traffic, please see **[Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)**.
 * **[Harmony 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402)** is required for the mod to work
 * The markings are procedural and will be automatically redrawn when you edit the intersection.  Meaning you can move the roads around with **[Move It](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021)** and you will not need to redraw your lines.
