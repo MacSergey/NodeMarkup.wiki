@@ -1,4 +1,5 @@
-[![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
+[![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88661136-42582980-d095-11ea-8ac3-6018c91af0bc.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
+
 
 #                                                                      **Overview**
 
