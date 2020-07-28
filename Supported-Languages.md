@@ -2,6 +2,7 @@
 * French
 * German
 * Japanese
+* Polish
 * Spanish
 
 
