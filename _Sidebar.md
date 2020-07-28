@@ -3,7 +3,6 @@
 #### [[Installation]]
 
 * [[Incompatible mods]]
-* [[Supported Networks]]
 * [[Languages]]
 
 #### [[Troubleshooting]]
