@@ -2,7 +2,7 @@
 
 1. Read through any known [[Incompatible Mods]]
      * NOTE:  There is a BETA version of IMT also. Please make sure you only have either the Stable or BETA not both.  If you have both subscribed they will conflict.
-1. Read through [[Known Issues/Bugs]]
+1. Read through [[Known Issues & Bugs]]
 1. Exit City Skylines if you are currently in game
 1. Click the Subscribe button to [Intersection Marking Tool (IMT)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403) through the Steam Workshop
 1. Launch City Skylines and Enable IMT in the Content Manager in the Mods section
