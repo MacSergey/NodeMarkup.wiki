@@ -2,11 +2,10 @@ If a link is **[[Red]]** it is not working
 
 #### [[Installation]]
 
-* [[Incompatible Mods]]
-
 #### [[Troubleshooting]]
 
-* **[[Report an Issue/Bug]]**
+* [[Incompatible Mods]]
+* [[Report an Issue/Bug]]
 * [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
