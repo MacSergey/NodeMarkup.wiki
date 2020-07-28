@@ -2,12 +2,12 @@ ___(If a link is **[[Red]]** it is not working)___
 
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
-#### [[IMT Menu Panel]]:
+#### IMT Menu Panel
 * [[Points]]
 * [[Lines]]
 * [[Fillers]]
 * [[Templates]]
-#### [[Options Menu]]
+#### Options Menu
 * [[TBD]]
 * [[Keyboard Shortcuts]]
 #### Guides:
