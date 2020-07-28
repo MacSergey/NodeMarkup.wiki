@@ -9,6 +9,6 @@
 * The markings are not considered objects by the game so there is no impact on Game Limits
 * Little to no performance impact which can vary based on each users system.
 * This tool can be disabled or unsubscribed at any time without breaking save games
-     * WARNING: If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings. These are NOT recoverable EVEN IF the mod is re-enabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
+     * **WARNING**: If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings. These are NOT recoverable EVEN IF the mod is re-enabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
 
 
