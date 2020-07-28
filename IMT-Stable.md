@@ -1,4 +1,4 @@
-[![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
+[![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88659592-8990eb00-d092-11ea-92aa-2ceb33d7f6f5.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
 # Version 1.2 Release ⬇️ 
 
