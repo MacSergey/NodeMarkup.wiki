@@ -3,7 +3,7 @@
 #### [[Installation]]
 
 * [[Incompatible mods]]
-* [[Languages]]
+* [[Supported Languages]]
 
 #### [[Troubleshooting]]
 
