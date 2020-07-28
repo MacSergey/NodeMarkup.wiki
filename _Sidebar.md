@@ -1,4 +1,4 @@
-**Red links are working as we are still under construction**
+**Red links are not working as we are still under construction**
 
 #### [[Installation]]
 
