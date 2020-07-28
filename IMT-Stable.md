@@ -2,7 +2,7 @@
 
 # Version 1.2 Release
 
-Update: Jul 26 @ 4:03pm
+Update: Jul 26
 * Fillers. Space between lines can be filled in to indicate the areas prohibited for stopping or driving. 3 styles are available: Lines, Grid and Solid Fill. To create hold Alt.
 * Stop lines. It is now possible to connect two points on the same road to create a stop line. 2 available styles: "Solid" and "Dashed".
 * New line style: "Solid &amp; Dashed".
@@ -13,11 +13,11 @@ Update: Jul 26 @ 4:03pm
 * Line segment with the rule will be highlighted when hovering over the edit panel of that rule.
 * Added Simplified Chinese translation.  
 
-Update: Jul 15 @ 12:44am
+Update: Jul 15
 * Fix zh culture code
 
 # Version 1.1 Release
-Update: Jul 14 @ 12:01pm
+Update: Jul 14
 * "What`s New" message this will pop-up one time after an update and can be disabled in the Options menu.
 * Added the following translations: Czech, Dutch, French, German, Japanese, Polish, Russian, and Spanish (Please contact the mod author to assist with translation into your own language).
 * End Points can now be dragged from one to another by holding Ctrl.
@@ -30,9 +30,9 @@ Update: Jul 14 @ 12:01pm
 * Activation shortcut will now trigger when another tool opens while Marking Tool is already opened.
 
 
-Update: Jul 7 @ 2:07pm
+Update: Jul 7
 * Fix color save
 * Fix set dash length
 
 # Version 1.0 Release
-Update: Jul 6 @ 9:40am  - Upload to Steam Workshop
+Update: Jul 6  - Upload to Steam Workshop
