@@ -1,4 +1,4 @@
-**Red links are broken, this wiki is a work in progress**
+**Red links are currently not up and running as we are still under construction**
 
 #### [[Installation]]
 
