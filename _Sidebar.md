@@ -18,6 +18,7 @@ ___(If a link is **[[Red]]** it is not working)___
 * [[Report an Issue/Bug]]
 * [Share A Screenshot](./Share-screenshots)
 * [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
+#### [[Version Updates]]
 #### Upcoming:
 * [[TBD]]
 #### Miscellaneous:
