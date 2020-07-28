@@ -1,6 +1,6 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
-# Version 1.2 Release
+# Version 1.2 Release ⬇️ 
 
 Update: Jul 26
 * Fillers. Space between lines can be filled in to indicate the areas prohibited for stopping or driving. 3 styles are available: Lines, Grid and Solid Fill. To create hold Alt.
@@ -16,7 +16,7 @@ Update: Jul 26
 Update: Jul 15
 * Fix zh culture code
 
-# Version 1.1 Release
+# Version 1.1 Release ⬇️ 
 Update: Jul 14
 * "What`s New" message this will pop-up one time after an update and can be disabled in the Options menu.
 * Added the following translations: Czech, Dutch, French, German, Japanese, Polish, Russian, and Spanish (Please contact the mod author to assist with translation into your own language).
@@ -34,5 +34,5 @@ Update: Jul 7
 * Fix color save
 * Fix set dash length
 
-# Version 1.0 Release
+# Version 1.0 Release ⬇️ 
 Update: Jul 6  - Upload to Steam Workshop
