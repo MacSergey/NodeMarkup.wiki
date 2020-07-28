@@ -1,4 +1,4 @@
-#To Install IMT:
+# To Install IMT:
 
 1. Read through any known [[Incompatible Mods]]
      * NOTE:  There is a BETA version of IMT also. Please make sure you only have either the Stable or BETA not both.  If you have both subscribed they will conflict.
