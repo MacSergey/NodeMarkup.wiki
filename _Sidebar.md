@@ -15,7 +15,7 @@ ___(If a link is **[[Red]]** it is not working)___
 * [[Incompatible Mods]]
 * [[Report an Issue/Bug]]
 * [Share Screenshot](./Share-screenshots)
-* [Share Log file](./Share-your-Cities-Skylines-log-file)
+* [Share Log file](./How-to-Share-Your-Log-From-Cities-Skylines)
 #### Upcoming:
 * [[TBD]]
 #### Miscellaneous:
