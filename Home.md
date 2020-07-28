@@ -1,5 +1,4 @@
-![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)
-
+[![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 **Overview**
 
 * This mod allows you to quickly create road markings at intersections. 
