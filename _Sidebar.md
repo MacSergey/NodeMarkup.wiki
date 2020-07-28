@@ -3,7 +3,6 @@ If a link is **[[Red]]** it is not working
 #### [[Installation]]
 
 * [[Incompatible Mods]]
-* [[Supported Languages]]
 
 #### [[Troubleshooting]]
 
