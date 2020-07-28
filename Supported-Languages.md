@@ -1,5 +1,5 @@
 * Chinese Simplified
-* Czechoslovakian
+* Czech
 * Dutch
 * English
 * Finnish
