@@ -2,7 +2,6 @@ ___(If a link is **[[Red]]** it is not working)___
 
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
-
 #### [[IMT Menu Panel]]:
 * [[Shortcuts]]
 * TBD:
