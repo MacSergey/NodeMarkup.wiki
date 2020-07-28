@@ -11,7 +11,7 @@
 * [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
-#### [[Menu]]:
+#### [[IMT Menu Panel]]:
 
 * [[Shortcuts]]
 * TBD:
