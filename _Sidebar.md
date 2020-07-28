@@ -7,7 +7,7 @@
 
 #### [[Troubleshooting]]
 
-* **[[Report a Bug]]**
+* **[[Report an Issue/Bug]]**
 * [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
