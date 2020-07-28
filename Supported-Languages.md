@@ -5,6 +5,7 @@
 * Finnish
 * French
 * German
+* Italian
 * Japanese
 * Polish
 * Russian
