@@ -1,6 +1,6 @@
 ___(If a link is **[[Red]]** it is not working)___
 
-#### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
+#### [Overview](./wiki)
 #### [[Installation]]
 #### [[IMT Menu Panel]]:
 * [[Shortcuts]]
@@ -14,8 +14,8 @@ ___(If a link is **[[Red]]** it is not working)___
 #### [[Troubleshooting]]
 * [[Incompatible Mods]]
 * [[Report an Issue/Bug]]
-* [Share Screenshot](./Share-screenshots)
-* [Share Log file](./How-to-Share-Your-Log-From-Cities-Skylines)
+* [Share A Screenshot](./Share-screenshots)
+* [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
 #### Upcoming:
 * [[TBD]]
 #### Miscellaneous:
