@@ -13,3 +13,4 @@
      * **WARNING**: If the game is saved while the mod is not enabled in the Content Manager the new save will lose any and all intersection markings. These are NOT recoverable EVEN IF the mod is re-enabled for the new save at a later time. The only way to recover the markings would be to load a previously saved game that has the markings in it with the Intersection Marking Tool enabled in the Content Manager.
 
 
+[![Watch the video](https://user-images.githubusercontent.com/61927430/88627523-ab29ac80-d069-11ea-9c2e-d47789a1dd66.png)](https://www.youtube.com/watch?v=7ZI0Lbo5OwY)
