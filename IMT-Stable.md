@@ -15,7 +15,7 @@ Update: Jul 26
 
 Update: Jul 15
 * Fix zh culture code
-
+___  
 # Version 1.1 Release ⬇️ 
 Update: Jul 14
 * "What`s New" message this will pop-up one time after an update and can be disabled in the Options menu.
