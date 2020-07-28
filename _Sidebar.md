@@ -1,4 +1,4 @@
-**Red links are not working as we are still under construction**
+If a link is **[[Red]]** it is not working
 
 #### [[Installation]]
 
