@@ -7,5 +7,4 @@ Please try some of the following steps before creating an issue:
 
 
 [[Incompatible Mods]]
-
-[[Known Issues / Bugs]]
+[[Known Issues and Bugs]]
