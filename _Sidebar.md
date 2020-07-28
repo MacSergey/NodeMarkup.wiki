@@ -32,5 +32,4 @@ Upcoming:
 
 #### Miscellaneous:
 
-* [CSL Modding Info](https://cslmodding.info)
-* [[Other Good Stuff]] regarding Intersection Mark Tool
+* [[Other Good Stuff]] regarding Intersection Mark Tool and other things!
