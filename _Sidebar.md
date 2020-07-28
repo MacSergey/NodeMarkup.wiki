@@ -2,7 +2,7 @@
 
 #### [[Installation]]
 
-* [[Incompatible mods]]
+* [[Incompatible Mods]]
 * [[Supported Languages]]
 
 #### [[Troubleshooting]]
