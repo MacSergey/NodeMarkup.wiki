@@ -6,5 +6,5 @@
 Please try some of the following steps before creating an issue:
 
 
-[[Incompatible Mods]]
+[[Incompatible Mods]]  
 [[Known Issues and Bugs]]
