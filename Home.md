@@ -1,5 +1,4 @@
-Welcome to the Intersection Marking Tool wiki!
-
+![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88609721-165f8880-d042-11ea-9757-df25b5aeb871.png)
 
 **Overview**
 
