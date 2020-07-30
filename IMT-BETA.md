@@ -1,6 +1,9 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
+Update: Jul 29  
+Fixed Errors  
+
 Update: Jul 27
 
 Update: Jul 27 
