@@ -14,12 +14,12 @@ After choosing your preferred method above; highlight and click the intersection
 
 # The IMT Menu Panel  
 There are 4 tabs:  
-     * **Points**  
-This shows all available Line marking points for the selected intersection. The marking To and From points are automatically detected based on the lanes of the road.
-     * **Lines**
+     * [[**Points**]]  
+This shows all available Line marking points for the selected intersection. The marking To and From points are automatically detected based on the lanes of the road.  
+     * [[**Lines**]]
 This shows all lines and dashed lines created at the selected intersection.  
-     * **Fillers**
+     * [[**Fillers**]]
 This shows all fillers created at the selected intersection.  
-     * **Templates**  
+     * [[**Templates**]]  
 This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
 
