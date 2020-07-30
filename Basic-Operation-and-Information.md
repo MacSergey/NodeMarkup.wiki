@@ -14,7 +14,8 @@ After choosing your preferred method above; highlight and click the intersection
 
 # The IMT Menu Panel  
 There are 4 tabs:  
-Click link for more information on settings and/or how to create items
+
+(_Click link for more information on settings and/or how to create items_)
 * **[[Points]]**
 This shows all available Line marking points for the selected intersection. The To and From marking points are automatically detected based on the lanes of the road.  
 * **[[Lines]]**
