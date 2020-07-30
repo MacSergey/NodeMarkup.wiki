@@ -1,20 +1,8 @@
 ### Under Construction
 
-The Menu:
-There are 3 tabs:
-* Points
-     * This shows all available marking points for the selected intersection. The marking end points are automatically detected based on the lanes of the road. 
-* Lines
-     * This shows all lines you have created at the selected intersection
-* Templates
-     * This shows all templates you have created and which templates you have set as defaults for the 4 different line styles
 
 What’s Included:
-Dashed line (default) 
-Use the following shortcuts while creating a line if another option other than “Dashed” is wanted:
-Solid (Shift + Click)
-Double Dashed (Ctrl + Click) 
-Double Solid (Shift + Ctrl + Click) 
+
 ALL MARKING OPTIONS can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color and a slider for it is included with the palette also.)
 Double Dashed and Double Solid lines have additional Offset options
 Double Dashed comes with additional options for dash length and spacing
