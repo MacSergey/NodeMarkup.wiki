@@ -1,1 +1,0 @@
-[![Watch the video](https://user-images.githubusercontent.com/61927430/88628808-b4b41400-d06b-11ea-9b99-d01818c1540a.png)](https://www.youtube.com/watch?v=7ZI0Lbo5OwY)
