@@ -22,7 +22,6 @@ ___(If a link is **[[Red]]** it is not working)___
 #### Info On Released Updates
 * [[IMT Stable]]
 * [[IMT BETA]]
-#### Upcoming:
-* [[TBD]]
+#### [[Plans]]
 #### Miscellaneous:
 * [[Other Good Stuff]] regarding Intersection Mark Tool and other things!
