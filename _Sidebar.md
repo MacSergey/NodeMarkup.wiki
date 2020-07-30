@@ -2,7 +2,7 @@ ___(If a link is **[[Red]]** it is not working)___
 
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
-####  [[Basic Operation]]
+####  [[Basic Operation and Information]]
 #### IMT Menu Panel
 * [[Points]]
 * [[Lines]]
