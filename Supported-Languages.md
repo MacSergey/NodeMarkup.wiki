@@ -8,6 +8,7 @@
 * Italian
 * Japanese
 * Polish
+* Portuguese 
 * Russian
 * Spanish
 
