@@ -1,36 +1,26 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
-Update: Jul 29  
-Fixed Errors  
+Update: July 29
+* Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux
+* Added "Double Solid" and "Double Dashed" Stop Line styles
+* Added Italian and Portuguese translations
 
-Update: Jul 27
+# Version 1.2.1 Released ⬆️ 
 
-Update: Jul 27 
-
-# Version 1.2.1 ⬆️ 
-
-### _Version 1.2 Released to Stable_
-
-Update: Jul 26 
-
-Update: Jul 26 
-
-Update: Jul 26 
-
-update localizes
-
-Update: Jul 26 
-
-Update: Jul 26
-
-segment replacement
-
-Update: Jul 25
-
-Update: Jul 25
-
-Color copy/paste; Solid filler
+### _Version 1.2 Released to Stable_  
+* Update localizes
+* Segment replacement
+* Add color palette Copy/Paste 
+* Added Solid Filler
+* Added Fillers - Space between lines can be filled in to indicate the areas prohibited for stopping or driving. 3 styles are available: Lines, Grid and Solid Fill. To create hold Alt.
+* Added Stop lines - It is now possible to connect two points on the same road to create a stop line.  Available in 2 styles: "Solid" and "Dashed".
+* New line style: "Solid & Dashed"
+* Lines and Templates in the list now have new icons that show style and color
+* Markings will be now copied when the road is copied with Move It (function will not become available until Move It mod is updated).
+* Upgrading the road to a different road with the same amount of lanes will now preserve the markings
+* Line segment with the rule will be highlighted when hovering over the edit panel of that rule.
+* Added Simplified Chinese translation
 
 # Version 1.2 ⬆️ 
 Update: Jul 24 - Upload to Steam Workshop
