@@ -1,6 +1,8 @@
 _**All Keyboard shortcuts listed are the defaults**_  
 
-### To activate IMT outside of the "Roads" menu:  Ctrl + L
+### To activate IMT outside of the "Roads" menu:  Ctrl + L  
+### To activate Filler points instead of Line points:  
+* On Windows and Linux OS:  Press and **hold** the Alt key (can be released after first point is selected)
 
 ### Keyboard shortcuts while [[Lines]] menu is active:  
 * **Solid**:  Shift + Left mouse click
