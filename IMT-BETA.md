@@ -1,12 +1,16 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
+
+# Version 1.3 [BETA] Released ⬆️ 
+
+### _Version 1.2.1 Released to Stable_  
 Update: July 29
 * Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux
 * Added "Double Solid" and "Double Dashed" Stop Line styles
 * Added Italian and Portuguese translations
 
-# Version 1.2.1 Released ⬆️ 
+# Version 1.2.1 [BETA] Released ⬆️ 
 
 ### _Version 1.2 Released to Stable_  
 * Update localizes
@@ -22,5 +26,5 @@ Update: July 29
 * Line segment with the rule will be highlighted when hovering over the edit panel of that rule.
 * Added Simplified Chinese translation
 
-# Version 1.2 ⬆️ 
+# Version 1.2 [BETA] ⬆️ 
 Update: Jul 24 - Upload to Steam Workshop
