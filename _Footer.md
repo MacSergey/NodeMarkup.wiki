@@ -1,1 +1,1 @@
-[[Troubleshooting]] | 
+[[Basic Operation and Information]] | [[Troubleshooting]]
