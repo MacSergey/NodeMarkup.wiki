@@ -1,5 +1,13 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88661136-42582980-d095-11ea-8ac3-6018c91af0bc.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
+# Version 1.2.1 Release ⬇️  
+
+Update: Jul 30 @ 1:46am
+* Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux.
+* Added "Double Solid" and "Double Dashed" Stop Line styles.
+* Added Italian and Portuguese translations.
+___  
+
 # Version 1.2 Release ⬇️ 
 
 Update: Jul 26
