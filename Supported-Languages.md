@@ -1,4 +1,4 @@
-* Chinese Simplified
+* Chinese - Simplified
 * Czech
 * Dutch
 * English
