@@ -38,3 +38,11 @@ ___
 
 ALL MARKING OPTIONS can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color and a slider for it is included with the palette also.)
 
+5 different [[Line]] styles
+* Dash
+* Double Dash
+* Solid
+* Double Solid
+* Solid-Dash
+
+
