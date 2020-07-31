@@ -14,7 +14,9 @@ ___
 ___  
 # How To Remove Markings  
 #### _NOTE: Deletions cannot be undone_
-Delete Individual Markings:
+**Delete Individual Markings**
+Click the X next to any Line, Filler or Template to delete it.
+
 Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn RED warning you it will be deleted once the end point is clicked. Or go to the Lines tab in the menu and click the X next to the line (there is no warning and cannot be undone)
 
 Delete Markings from an Intersection: Select the intersection Press Ctrl + Shift + D
