@@ -4,11 +4,11 @@ TBD = To Be Decided)___
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
-#### IMT Menu Panel
-* [[Points]]
-* [[Lines]]
-* [[Fillers]]
-* [[Templates]]
+* IMT Menu Panel
+     * [[Points]]
+     * [[Lines]]
+     * [[Fillers]]
+     * [[Templates]]
 #### Options Menu
 * [[TBD]]
 * [[Keyboard Shortcuts]]
