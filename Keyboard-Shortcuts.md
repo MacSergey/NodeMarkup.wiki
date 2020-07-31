@@ -7,6 +7,5 @@ _**All Keyboard shortcuts listed are the defaults**_
 * **Double Dash**:  Ctrl + Left mouse click
 * **Double Solid**:  Shift + Ctrl + Left mouse click
 
-
-
-![under_constructionA](https://user-images.githubusercontent.com/61927430/88662661-81877a00-d097-11ea-9606-b9289a238e3f.gif)
+### Delete Markings from an Intersection
+Select the intersection then press Ctrl + Shift + D
