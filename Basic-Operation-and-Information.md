@@ -36,13 +36,25 @@ This shows all Line and Filler templates created by a user.  It also shows which
 ___
 # What’s Included
 
-ALL MARKING OPTIONS can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color and a slider for it is included with the palette also.)
+****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
 
-5 different [[Line]] styles
+**5 different styles of [[Lines]]**
 * Dash
 * Double Dash
 * Solid
 * Double Solid
-* Solid-Dash
+* Solid-Dash  
 
+**4 different styles of Stop [[Lines]]**
+* Stop Line
+* Double Stop Line
+* Dash Stop Line
+* Double Dash Stop Line  
+
+**3 different styles of [[Fillers]]**
+* Stripes
+* Grid
+* Solid
+
+**Create customized [[Templates]] and set the default of each type of style**
 
