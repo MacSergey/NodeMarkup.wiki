@@ -14,10 +14,10 @@ ___
 ___  
 # How To Remove Markings  
 #### _NOTE: Deletions cannot be undone_
-**Delete Individual Markings**
+**Delete Individual Markings**  
 Click the X next to any Line, Filler or Template to delete it.  
+![Detele Option pmg](https://user-images.githubusercontent.com/61927430/88997163-4316d880-d2ac-11ea-91a0-29ff4159df89.png)  
 
-![Detele Option pmg](https://user-images.githubusercontent.com/61927430/88997021-e2879b80-d2ab-11ea-9810-7e7200cfe6c3.png)  
 
 
 Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn RED warning you it will be deleted once the end point is clicked. Or go to the Lines tab in the menu and click the X next to the line (there is no warning and cannot be undone)
