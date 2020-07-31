@@ -12,10 +12,7 @@
 * A variety of **[[Supported Languages]]**.
 * This tool can be disabled or unsubscribed at any time without breaking save games.
 ___
-# What’s Included
-
-****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
-
+# What’s Included  
 **5 different styles of [[Lines]]**
 * Dash
 * Double Dash
@@ -34,4 +31,5 @@ ___
 * Grid
 * Solid
 
-**Create customized [[Templates]] and set the default of each type of style**
+**Create customized [[Templates]] and set the default of each type of style**  
+****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
