@@ -25,3 +25,7 @@ This shows all fillers created at the selected intersection.
 * **[[Templates]]**
 This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
 
+# What’s Included
+
+ALL MARKING OPTIONS can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color and a slider for it is included with the palette also.)
+
