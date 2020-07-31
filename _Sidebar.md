@@ -23,6 +23,6 @@ TBD = To Be Decided)___
 #### Info On Released Updates
 * [[IMT Stable]]
 * [[IMT BETA]]
-#### [[Plans]]
+#### [[Planned]]
 #### Miscellaneous:
 * [[Other Good Stuff]] regarding Intersection Mark Tool and other things!
