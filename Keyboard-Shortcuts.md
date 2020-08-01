@@ -9,5 +9,5 @@ _**All Keyboard shortcuts listed are the defaults**_
 * **Double Dash**:  Ctrl + Left mouse click
 * **Double Solid**:  Shift + Ctrl + Left mouse click
 
-### Delete Markings from an Intersection
+### Delete _ALL_ Markings from an Intersection
 Select the intersection then press Ctrl + Shift + D
