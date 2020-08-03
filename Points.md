@@ -1,1 +1,1 @@
-Change Offet
+Change Offset
