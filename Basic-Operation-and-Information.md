@@ -20,7 +20,7 @@ Click the X next to any Line, Filler or Template to delete it.
 ![Detele Option pmg](https://user-images.githubusercontent.com/61927430/88997163-4316d880-d2ac-11ea-91a0-29ff4159df89.png)  
 
 **Alternate way to delete individual [[Lines]]**  
-     Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn RED warning you it will be deleted once the end point is clicked. 
+     Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn [[RED]] warning you it will be deleted once the end point is clicked. 
 
 **Delete _ALL_ Markings from an Intersection**  
 Select the intersection Press Ctrl + Shift + D
