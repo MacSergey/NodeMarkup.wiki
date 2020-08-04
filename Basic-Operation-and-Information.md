@@ -1,7 +1,8 @@
 # How To Open  
-Open the "Roads" menu  
+
 * Use the default keyboard shortcut ****Ctrl + L**** (This is re-mappable if needed in the Options menu)  
      #### Or
+* Open the "Roads" menu  
 * Click the unique button under the Road Toolbox  
 ![UniqueButton](https://user-images.githubusercontent.com/61927430/88870667-2ce91980-d1d3-11ea-898a-f4f3893fe24a.png)  
 
