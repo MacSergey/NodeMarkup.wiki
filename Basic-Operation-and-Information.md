@@ -28,6 +28,7 @@ Select the intersection Press Ctrl + Shift + D
 **If you are really desperate to start over**
 * Open the Options menu for Intersection Marking Tool  
 * Select `Delete markings from all intersections`  
+This will delete all markings from the entire map
 _Warning: This action cannot be undone_
 ___
 # The IMT Menu Panel  
