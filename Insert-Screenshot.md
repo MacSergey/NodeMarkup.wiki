@@ -1,2 +1,2 @@
-[[Points]]
-[[Basic Operation and Information]]
+* [[Points]]
+* [[Basic Operation and Information]]
