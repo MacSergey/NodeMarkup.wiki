@@ -9,4 +9,4 @@ The offset can be adjusted by any of the means:
 * Using the mouse scroll option
 
 
-#### Insert Screeshot
+#### [[Insert Screenshot]]
