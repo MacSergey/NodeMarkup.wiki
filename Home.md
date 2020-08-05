@@ -20,7 +20,7 @@ ___
 * Double Solid
 * Solid-Dash  
 
-**4 different styles of Stop [[Lines]]**
+**4 different styles of Stop Lines**
 * Stop Line
 * Double Stop Line
 * Dash Stop Line
