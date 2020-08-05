@@ -1,9 +1,14 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
+* Added Chevron Filler
+* Added feature to delete a rule for a line that does not intersect so it becomes invisible
+* Added Copy/Paste functionality for [[Lines]] and [[Fillers]]
+* Improved Stop Lines
+* Added perpendicular lines drawing
 
 # Version 1.3 [BETA] Released ⬆️ 
-
+___
 ### _Version 1.2.1 Released to Stable_  
 Update: July 29
 * Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux
@@ -11,7 +16,7 @@ Update: July 29
 * Added Italian and Portuguese translations
 
 # Version 1.2.1 [BETA] Released ⬆️ 
-
+___
 ### _Version 1.2 Released to Stable_  
 * Update localizes
 * Segment replacement
