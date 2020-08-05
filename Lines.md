@@ -34,11 +34,16 @@ If you have a line you wish to no longer use but it is needed because other line
 
 Instead, delete the RULES of the line you do not want to be seen in the Lines tab. You do this by pressing the X in the right hand corner for any and all rules even if there is only 1. Once the line does have rules and nothing but the “Add Rule” Button remains the line becomes invisible on the road but it will still be held as a placeholder in the left hand panel of the Lines tab.  The line can be highlighted on the road and should you choose to use the line again simply click "Add Rule" and set up the properties
 
-Some FYI's about Rules:
-
+Some FYI's about Rules:  
 "From" is the start of the customized segment. 
 
-"To" is the end of the customized segment.   
+"To" is the end of the customized segment.  
+
+* A rule that overlaps another rule's To / From points will always overwrite the other rule causing it not to appear.  The bigger line always eats the smaller line...
+
+![image0](https://user-images.githubusercontent.com/61927430/89385836-76e36b00-d6bd-11ea-8c20-6c09e57db3e1.jpg)
+
+ 
 
 When adding a rule the From and To fields are "Not Set" until you set them up where you want them 
 
