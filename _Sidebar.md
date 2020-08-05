@@ -26,4 +26,4 @@ _TBD = To Be Decided_
 * [[IMT BETA]]
 #### [[Planned]]
 #### Miscellaneous:
-* [[Other Good Stuff]] regarding Intersection Mark Tool and other things!
+* [[Other Good Stuff]]
