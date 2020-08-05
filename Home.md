@@ -34,4 +34,4 @@ ___
 
 **Create customized [[Templates]] and set the default of each type of style**  
 
-****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
+### ****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
