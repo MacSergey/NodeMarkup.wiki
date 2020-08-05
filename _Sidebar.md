@@ -11,7 +11,7 @@ TBD = To Be Decided)___
      * [[Templates]]
 #### Options Menu
 * [[TBD]]
-* [[Keyboard Shortcuts]]
+* [[Keyboard and Mouse Shortcuts]]
 #### Guides:
 * TBD:
     * [[TBD]]
