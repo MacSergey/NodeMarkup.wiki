@@ -7,3 +7,6 @@ The offset can be adjusted by any of the means:
 * Clicking and dragging point to desired location
 * Typing in numbers 
 * Using the mouse scroll option
+
+
+#### Insert Screeshot
