@@ -24,12 +24,14 @@ Click the X next to any Line, Filler or Template to delete it.
 
 **Delete _ALL_ Markings from an Intersection**  
 Select the intersection Press Ctrl + Shift + D
+[[Insert Screenshot]]
 
 **If you are really desperate to start over**
 * Open the Options menu for Intersection Marking Tool  
 * Select `Delete markings from all intersections`  
 This will delete all markings from the entire map.
 _Warning: This action cannot be undone_
+[[Insert Screenshot]]
 ___
 # The IMT Menu Panel  
 There are 4 tabs:  
@@ -43,3 +45,4 @@ This shows all lines and dashed lines created at the selected intersection.
 This shows all fillers created at the selected intersection.  
 * **[[Templates]]**
 This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
+[[Insert Screenshot]]
