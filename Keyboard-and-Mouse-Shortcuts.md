@@ -14,7 +14,7 @@ ___
 Select the intersection then press Ctrl + Shift + D
 ___
 ### Points Menu Keyboard and Mouse Shortcuts  
-* **Change Offset**  
+**Change Offset**  
 * Change number by increments of 1:  Mouse scroll up or down
 * Change number by increments of 0.01:  Ctrl + mouse scroll 
 ### Lines Menu Keyboard and Mouse Shortcuts  
