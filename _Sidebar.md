@@ -1,4 +1,4 @@
-___(If a link is **[[Red]]** it is not working. 
+___(This Wiki is still under construction.  If a link is **[[Red]]** it is not working. 
 TBD = To Be Decided)___
 
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
