@@ -30,6 +30,7 @@ ___
 * Stripes
 * Grid
 * Solid
+* Chevron `(BETA Only)`
 
 **Create customized [[Templates]] and set the default of each type of style**  
 
