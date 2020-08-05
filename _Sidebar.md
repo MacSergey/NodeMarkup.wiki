@@ -1,5 +1,6 @@
-___(This Wiki is still under construction.  If a link is **[[Red]]** it is not working. 
-TBD = To Be Decided)___
+# This Wiki is still under construction.
+_**If a link is **[[Red]]** it is not working. **_
+_TBD = To Be Decided_
 
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
