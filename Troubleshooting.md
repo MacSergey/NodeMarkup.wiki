@@ -1,3 +1,4 @@
+
 ### First and Foremost
 ### There are two versions, [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403&tscn=1596559684) and [BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925).  Please make sure you only have ONE of them subscribed (not just disabled).  If you have both subscribed they will conflict.  
 
@@ -8,10 +9,12 @@
 * Check
      * IMT [[Incompatible Mods]] list  
      * [[Known Issues and Bugs]]  
+     * Your mods to make sure they aren't on the most updated known [Cities Skylines Broken & Incompatible Mods List](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview) 
 * Mod Checker - See the Auto Repair Log found in the Options menu
 * General
 
-* Cities Skylines Broken & Incompatible Mods List https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview (updated known list of among the CS 
+
+
 * Content manager / Mod options / Settings
 
 ![under_constructionA](https://user-images.githubusercontent.com/61927430/88620275-ce992b00-d05a-11ea-90cb-f14597c63e37.gif)
