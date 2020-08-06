@@ -10,7 +10,7 @@
      * [Frequently Asked Questions](./FAQ)
      * IMT [[Incompatible Mods]] list  
      * [[Known Issues and Bugs]]  
-     * Your mods to make sure they aren't on the most updated known [Cities Skylines Broken & Incompatible Mods List](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview) 
+     * Make sure all your mods are updated and not on the [Cities Skylines Broken & Incompatible Mods List](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview) 
 * Subscribe and enable [Mod Compatibility Checker](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132) and check for additional mod issues by looking at the the Auto Repair Log found in the Options menu of Cities Skylines.  
 * General
 
