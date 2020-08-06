@@ -1,7 +1,7 @@
 Frequently Asked Questions
 
 **Q. Why can't I see the lines from further away?**  
-**A.** _Change the rendering distance from the 300m default in the options menu to your liking._  
+**A.** _Change the rendering distance in the options menu to your liking._  
 ___
 **Q.  Why aren't my rules working?**  
 **A.**_Most likely you have a rule that is overlapping another.  A rule that overlaps another rule's To / From points will always overwrite the other rule causing it not to visibly change.  The bigger line always eats the smaller line...
