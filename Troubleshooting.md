@@ -17,8 +17,9 @@
 
 
 * Content manager / Mod options / Settings
-* [[Report an Issue/Bug]]
+
 * [Share A Screenshot](./Share-screenshots)
 * [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
+* [[Report an Issue/Bug]]
 
 ![under_constructionA](https://user-images.githubusercontent.com/61927430/88620275-ce992b00-d05a-11ea-90cb-f14597c63e37.gif)
