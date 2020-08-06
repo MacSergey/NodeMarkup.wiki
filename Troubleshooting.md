@@ -16,7 +16,6 @@
 
 
 * Content manager / Mod options / Settings
-* [[Incompatible Mods]]
 * [[Report an Issue/Bug]]
 * [Share A Screenshot](./Share-screenshots)
 * [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
