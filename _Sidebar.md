@@ -17,10 +17,6 @@ _TBD = To Be Decided_
 * TBD:
     * [[TBD]]
 #### [[Troubleshooting]]
-* [[Incompatible Mods]]
-* [[Report an Issue/Bug]]
-* [Share A Screenshot](./Share-screenshots)
-* [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
 #### Info On Released Updates
 * [[IMT Stable]]
 * [[IMT BETA]]
