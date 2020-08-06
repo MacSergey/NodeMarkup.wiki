@@ -1,5 +1,5 @@
 
-#Please do the following steps before creating an issue  
+# Please do the following steps before creating an issue  
 ### First and Foremost
 ### There are two versions, [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403&tscn=1596559684) and [BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925).  Please make sure you only have ONE of them subscribed (not just disabled).  If you have both subscribed they will conflict.  
 
