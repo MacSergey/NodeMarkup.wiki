@@ -7,7 +7,7 @@
 
 
 * Check
-     * [[FAQ]]
+     * [Frequently Asked Questions](./FAQ)
      * IMT [[Incompatible Mods]] list  
      * [[Known Issues and Bugs]]  
      * Your mods to make sure they aren't on the most updated known [Cities Skylines Broken & Incompatible Mods List](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview) 
