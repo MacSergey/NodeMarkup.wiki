@@ -20,6 +20,7 @@ _TBD = To Be Decided_
 #### Info On Released Updates
 * [[IMT Stable]]
 * [[IMT BETA]]
-#### [[Planned Updates]]
+#### [[Planned Updates]]  
+#### [[Suggestion Box]]
 #### Miscellaneous:
 * [[Other Good Stuff]]
