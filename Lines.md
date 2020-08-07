@@ -11,7 +11,7 @@ This will create a line. By default it will be Dash line if no keyboard shortcut
 * **Double Solid**:  Shift + Ctrl + Left mouse click
 * **Solid and Dash**: (Selected after drawing a line in the line drop down menu)
 
-
+* Stop Lines (default is Solid)
 
 By default all lines are colored white and are dashed. The line style and color of each mark can be customized and configured in the Lines tab so don’t worry if you start off with all dashes the first time  Adjust End Points to line up with the original road lines Should you require precision, there is an “Offset” option for each end point. To adjust this do one of the following: Select the point in the “Points” panel Or press Shift while clicking the desired end point. Change the number in the offset by typing or using your middle mouse button to scroll numbers up or down.
 
@@ -43,7 +43,6 @@ Some FYI's about Rules:
 
 ![image0](https://user-images.githubusercontent.com/61927430/89385836-76e36b00-d6bd-11ea-8c20-6c09e57db3e1.jpg)
 
- 
 
 When adding a rule the From and To fields are "Not Set" until you set them up where you want them 
 
