@@ -2,7 +2,7 @@
 **[[Red]] links do not work.**  
 _TBD = To Be Decided_
 
-#### [[Suggestion Box]]  
+#### [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
