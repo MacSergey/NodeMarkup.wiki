@@ -2,6 +2,7 @@
 **[[Red]] links do not work.**  
 _TBD = To Be Decided_
 
+#### [[Suggestion Box]]  
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
@@ -21,6 +22,5 @@ _TBD = To Be Decided_
 * [[IMT Stable]]
 * [[IMT BETA]]
 #### [[Planned Updates]]  
-#### [[Suggestion Box]]
 #### Miscellaneous:
 * [[Other Good Stuff]]
