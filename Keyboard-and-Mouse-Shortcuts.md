@@ -2,7 +2,7 @@
 
 ### To activate IMT outside of the "Roads" menu:  Ctrl + L  
 ### To activate [[Fillers]] menu instead of [[Lines]]:  
-* On Windows and Linux OS:  Press and **hold** the Alt key (can be released after first point is selected)
+* Press and **hold** the Alt key (can be released after first point is selected)
 * Press Ctrl + Shift + F
 ___
 ### Keyboard shortcuts _after_ selecting a "From" or "Starting" point to create a line:  
