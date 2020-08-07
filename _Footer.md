@@ -1,1 +1,1 @@
-[[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]]
+[[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]] | [[Suggestion Box]]
