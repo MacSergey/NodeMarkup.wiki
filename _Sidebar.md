@@ -18,7 +18,7 @@ _TBD = To Be Decided_
 * TBD:
     * [[TBD]]
 #### [[Troubleshooting]]
-#### Info On Released Updates
+#### [[Info On Released Updates]]
 * [[IMT Stable]]
 * [[IMT BETA]]
 #### [[Planned Updates]]  
