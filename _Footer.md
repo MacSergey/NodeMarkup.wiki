@@ -1,1 +1,1 @@
-[[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]] | [[Suggestion Box]]
+[[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]] | [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
