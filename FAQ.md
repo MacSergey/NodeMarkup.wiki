@@ -4,8 +4,8 @@
 **A.** _Change the rendering distance in the options menu to your liking._  
 ___
 **Q.  Why aren't my rules working?**  
-**A.**_Most likely you have a rule that is overlapping another.  A rule that overlaps another rule's To / From points will always overwrite the other rule causing it not to visibly change.  The bigger line always eats the smaller line...
+**A.**_Most likely you have a rule that is overlapping another.  A rule that overlaps another rule's To / From points will always overwrite the other rule causing it not to visibly change. The bigger line always eats the smaller line...
 
 ![image0](https://user-images.githubusercontent.com/61927430/89385836-76e36b00-d6bd-11ea-8c20-6c09e57db3e1.jpg)  
-_To fix it:  Review your rules and make sure the To / From points do not overlap._
+_To fix it:  Review your rules (starting with the rule that created the line to begin with) and make sure the To / From points do not overlap._
 ___
