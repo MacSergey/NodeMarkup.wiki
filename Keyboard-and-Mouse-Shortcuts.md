@@ -17,7 +17,7 @@ ___
 ### Points Menu Keyboard and Mouse Shortcuts  
 **Change Offset**  
 * Change number by increments of 1:  Mouse scroll up or down
-* Change number by increments of 0.01:  Ctrl + mouse scroll 
+* Change number by increments of 0.1:  Ctrl + mouse scroll 
 ### Lines Menu Keyboard and Mouse Shortcuts  
 ### Fillers Menu Keyboard and Mouse Shortcuts  
 ### Templates Keyboard and Mouse Shortcuts  
