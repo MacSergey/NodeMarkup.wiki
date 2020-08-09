@@ -1,6 +1,20 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
+1.3.0.264
+* Crosswalks saved
+* Portuguese updated  
+
+1.3.0.263
+* Added crosswalks (not saved yet)  
+
+1.3.0.257
+* Change perpendicular line overlay to blue
+* Fix detect intersect perpendicular lines with regular lines  
+
+1.3.0.252
+* New overlay for perpendicular line
+* Spanish updated
 * Added Chevron Filler
 * Added feature to delete a rule for a line that does not intersect so it becomes invisible
 * Added Copy/Paste functionality for [[Lines]] and [[Fillers]]
