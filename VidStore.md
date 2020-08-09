@@ -1,6 +1,6 @@
 Storage for Video Guides and Tutorials in no particular order
 
-https://youtu.be/CCcv78CMGxE
+* Points  https://youtu.be/CCcv78CMGxE
 
-https://youtu.be/9rEn8KGUzhE
+* Filler Error  https://youtu.be/9rEn8KGUzhE
 
