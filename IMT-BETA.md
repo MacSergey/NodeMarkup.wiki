@@ -6,8 +6,7 @@
 * Portuguese updated  
 
 1.3.0.263
-* ![Added Crosswalks (not saved yet)](https://cdn.discordapp.com/attachments/741994446480211979/742135851168825404/unknown.png) [Added crosswalks (not saved yet)](https://cdn.discordapp.com/attachments/741994446480211979/742135851168825404/unknown.png)  
-
+* Added Crosswalks (not saved yet)
 
 1.3.0.257
 * Change perpendicular line overlay to blue
