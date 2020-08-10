@@ -15,9 +15,19 @@ ___
 Select the intersection then press Ctrl + Shift + D
 ___
 ### Points Menu Keyboard and Mouse Shortcuts  
+**Selecting a point**
+* Shift + Click on the desired point (automatically takes you to [[Points]] tab and selects the point selected  
+
 **Change Offset**  
-* Change number by increments of 1:  Mouse scroll up or down
-* Change number by increments of 0.1:  Ctrl + mouse scroll 
+* Ctrl + Click and dragging point to desired location
+* Typing in numbers in [[Points]] tab on selected point
+* Using the mouse scroll option on selected point
+     * Mouse Scroll only:  + or - increments of 1
+     * Mouse scroll + holding Ctrl:  + or - increments of 0.1
+     * Mouse scroll + holding Shift:  + or - increments of 10
+
+
+
 ### Lines Menu Keyboard and Mouse Shortcuts  
 ### Fillers Menu Keyboard and Mouse Shortcuts  
 ### Templates Keyboard and Mouse Shortcuts  
