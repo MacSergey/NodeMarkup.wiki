@@ -25,8 +25,6 @@ Click the X next to any Line, Filler or Template to delete it.
 **Delete _ALL_ Markings from an Intersection**  
 Select the intersection Press Ctrl + Shift + D  
 
-[[Insert Screenshot]]
-
 **If you are really desperate to start over**
 * Open the Options menu for Intersection Marking Tool  
 * Select `Delete markings from all intersections`  
