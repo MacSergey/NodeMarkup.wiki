@@ -1,6 +1,15 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88660812-b0e8b780-d094-11ea-8a09-650145530acd.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925)
 
 # Current Updates ⬇️   
+
+1.3.0.270
+* Added separate crosswalk tab
+
+1.3.0.267  
+* Czech updated
+* Added before and after offset to zebra style
+* Added "Existing Crosswalk" style
+
 1.3.0.264
 * Crosswalks saved
 * Portuguese updated  
