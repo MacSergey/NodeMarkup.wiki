@@ -3,6 +3,6 @@
 
 ***
 * MAC OS Fillers menu keyboard shortcut not working as intended. 
-> (Fix is currently live in Beta)  
+> (Fix implemented 1.2.1 Stable)  
 
 ***
