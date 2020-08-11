@@ -2,28 +2,35 @@
 
 # Current Updates ⬇️   
 
+1.3.0.275
+* Added Lines grouping
+* Added option to disable grouping in Options menu
+
+1.3.0.273
+* Added Templates grouping
+
 1.3.0.270
-* Added separate crosswalk tab
+* Added separate Crosswalk tab
 
 1.3.0.267  
-* Czech updated
-* Added before and after offset to zebra style
+* Czech translation updated
+* Added before and after offset to zebra style Crosswalk
 * Added "Existing Crosswalk" style
 
 1.3.0.264
 * Crosswalks saved
-* Portuguese updated  
+* Portuguese translation updated  
 
 1.3.0.263
 * Added Crosswalks (not saved yet)
 
 1.3.0.257
-* Change perpendicular line overlay to blue
-* Fix detect intersect perpendicular lines with regular lines  
+* Changed Perpendicular line overlay to blue
+* Fixed detect intersect Perpendicular [[Lines]] with regular [[Lines]]
 
 1.3.0.252
-* New overlay for perpendicular line
-* Spanish updated
+* New overlay for Perpendicular line
+* Spanish translation updated
 * Added Chevron Filler
 * Added feature to delete a rule for a line that does not intersect so it becomes invisible
 * Added Copy/Paste functionality for [[Lines]] and [[Fillers]]
