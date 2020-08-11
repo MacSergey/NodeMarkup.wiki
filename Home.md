@@ -1,7 +1,7 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88661136-42582980-d095-11ea-8ac3-6018c91af0bc.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
 # Overview
-## A Cities Skylines mod which allows you to quickly create road markings at intersections.
+### A Cities Skylines mod which allows you to quickly create road markings at intersections.
 
 * This is for detailing and aesthetics _**ONLY**_ and _**WILL NOT**_ tell your traffic where to go. If you want to control traffic, please see [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252).
 
