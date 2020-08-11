@@ -19,7 +19,6 @@ ___
 #### [[FAQ]]
 #### Guides:
 * TBD:
-    * [[TBD]]
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
