@@ -1,8 +1,9 @@
 # This Wiki is still under construction.
 **[[Red]] links do not work.**  
 _TBD = To Be Decided_
-
+___
 #### [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
+___
 #### [Overview](https://github.com/MacSergey/NodeMarkup/wiki)
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
@@ -14,13 +15,16 @@ _TBD = To Be Decided_
 #### Options Menu
 * [[TBD]]
 * [[Keyboard and Mouse Shortcuts]]
+___
 #### Guides:
 * TBD:
     * [[TBD]]
 #### [[Troubleshooting]]
+___
 #### [[Info On Released Updates]]
 * [[IMT Stable]]
 * [[IMT BETA]]
-#### [[Planned Updates]]  
+#### [[Planned Updates]]
+___
 #### Miscellaneous:
 * [[Other Good Stuff]]
