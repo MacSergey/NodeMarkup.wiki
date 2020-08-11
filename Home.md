@@ -1,37 +1,39 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88661136-42582980-d095-11ea-8ac3-6018c91af0bc.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
+# Overview
+## A Cities Skylines mod which allows you to quickly create road markings at intersections.
 
-#                                                                      **Overview**
+* This is for detailing and aesthetics _**ONLY**_ and _**WILL NOT**_ tell your traffic where to go. If you want to control traffic, please see [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252).
 
-* This Cities Skylines mod allows you to quickly create road markings at intersections. 
-* It is **ONLY** for looks and detailing and _**WILL NOT**_ tell your traffic where to go.  If you want to control the traffic, please see **[Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)**.
-* **[Harmony 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402)** is required for the mod to work.
-* The markings are procedural and will be automatically redrawn when you edit the intersection.  Meaning you can move the roads around with **[Move It](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021)** and you will not need to redraw your lines.
-* The markings are not considered objects by the game so there is no impact on Game Limits.
-* Little to no performance impact which can vary based on each user's system.
-* A variety of **[[Supported Languages]]**.
+* [Harmony 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402) is required for the mod to work.
+
+* You can move and adjust the intersection with [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) and will not need to redraw your lines.  They automatically redraw themselves.
+
+* There is no impact to Game Limits since the markings are not considered objects by the game.
+
+* There is little to no performance impact which can vary based on each user's system.
+
 * This tool can be disabled or unsubscribed at any time without breaking save games.
 ___
-# What’s Included  
-**5 different styles of [[Lines]]**
-* Dash
-* Double Dash
-* Solid
-* Double Solid
-* Solid-Dash  
 
-**4 different styles of Stop Lines**
-* Stop Line
-* Double Stop Line
-* Dash Stop Line
-* Double Dash Stop Line  
+## What’s Included
+* A variety of [[Supported Languages]].
+* **ALL MARKING OPTIONS** can be colored with either a color palette or RGBA color numbers and sliders.
+* Create customized [[Templates]] and set and change the default you wish to use for each style in each category.
+* 3 categories for different road marking scenarios each with a variety of styles to choose from.
 
-**3 different styles of [[Fillers]]**
-* Stripes
-* Grid
-* Solid
-* Chevron `(BETA Only)`
+[[Lines]] | Stop Lines | [[Fillers]]
+:---: | :---: | :---:
+Dashed | Dashed | Stripes
+Double-Dashed | Double-Dashed | Grid
+Solid | Solid | Solid
+Double-Solid | Double-Solid | 
+Solid and Dashed |  | 
+___
 
-**Create customized [[Templates]] and set the default of each type of style**  
+![Questions](https://i.imgur.com/etP1bX0.png)  
+### See sidebar for documentation, guides, FAQ, information on releases and more.
+___
 
-### ****ALL MARKING OPTIONS**** can be colored with either a color palette or RGBA (A is for the opacity/transparency of the color) color picker and sliders.
+[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
+![Thankyou](https://i.imgur.com/TE7eFOo.png)
