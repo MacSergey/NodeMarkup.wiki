@@ -16,6 +16,7 @@ ___
 * [[TBD]]
 * [[Keyboard and Mouse Shortcuts]]
 ___
+#### [[FAQ]]
 #### Guides:
 * TBD:
     * [[TBD]]
