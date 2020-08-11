@@ -30,7 +30,7 @@
 * Improved Stop Lines
 * Added perpendicular lines drawing
 
-# Version 1.3 [BETA] Released ⬆️ 
+# Version 1.3 [BETA] Transition ⬆️ 
 ___
 ### _Version 1.2.1 Released to Stable_  
 Update: July 29
@@ -38,7 +38,7 @@ Update: July 29
 * Added "Double Solid" and "Double Dashed" Stop Line styles
 * Added Italian and Portuguese translations
 
-# Version 1.2.1 [BETA] Released ⬆️ 
+# Version 1.2.1 [BETA] Transition ⬆️ 
 ___
 ### _Version 1.2 Released to Stable_  
 * Update localizes
