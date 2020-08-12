@@ -26,7 +26,7 @@ Update and fix to overlays
 * Added Templates grouping
 
 1.3.0.270
-* Added separate Crosswalk tab
+* Added separate [[Crosswalks]] tab
 
 1.3.0.267  
 * Czech translation updated
