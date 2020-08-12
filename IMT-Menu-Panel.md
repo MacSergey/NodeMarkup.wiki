@@ -1,1 +1,15 @@
-![under-construction-gif-11](https://user-images.githubusercontent.com/61927430/88618686-f8e8e980-d056-11ea-9101-250bf2f196ea.gif)
+# The IMT Menu Panel
+## The Menu Panel will open once an intersection has been selected for marking.
+
+### There are 5 tabs
+(_Click link for more information on settings and/or how to create items_)
+* **[[Points]]**
+This shows all available To and From points for the selected intersection. The To and From points are automatically detected based on the lanes of the road.  
+* **[[Lines]]**
+This shows all lines and dashed lines created at the selected intersection.  
+* **[[Fillers]]**
+This shows all fillers created at the selected intersection.  
+* **[[Templates]]**
+This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
+
+[[Insert Screenshot]]
