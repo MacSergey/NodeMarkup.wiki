@@ -53,7 +53,7 @@ Update and fix to overlays
 * Improved Stop Lines
 * Added perpendicular lines drawing
 
-# Version 1.3 [BETA] Transition ⬆️ 
+# Version 1.3 [BETA] Available ⬆️ 
 ___
 ### _Version 1.2.1 Released to Stable_  
 Update: July 29
@@ -61,7 +61,7 @@ Update: July 29
 * Added "Double Solid" and "Double Dashed" Stop Line styles
 * Added Italian and Portuguese translations
 
-# Version 1.2.1 [BETA] Transition ⬆️ 
+# Version 1.2.1 [BETA] Available ⬆️ 
 ___
 ### _Version 1.2 Released to Stable_  
 * Update localizes
@@ -77,5 +77,5 @@ ___
 * Line segment with the rule will be highlighted when hovering over the edit panel of that rule.
 * Added Simplified Chinese translation
 
-# Version 1.2 [BETA] ⬆️ 
+# Version 1.2 [BETA] Available ⬆️ 
 Update: Jul 24 - Upload to Steam Workshop
