@@ -13,7 +13,7 @@ ___
 ___
 #### [[Shortcuts]]
 #### [[FAQ]]
-#### [[Video Guides & Tutorials]]
+#### [[Videos and Guides]]
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
