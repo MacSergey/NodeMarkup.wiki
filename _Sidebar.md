@@ -20,7 +20,7 @@ ___
 #### [[Keyboard and Mouse Shortcuts]]
 #### [[FAQ]]
 #### Guides:
-* [[Videos]]
+* [[Video Guides and Tutorials]]
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
