@@ -1,15 +1,17 @@
-# Creating A Line  
-Click an available point and click another available point. 
+# Lines Tab
+## This tab shows all lines created by a user at an intersection.  This will be empty if none have been created.
 
-This will create a line. By default it will be Dash line if no keyboard shortcut was used while clicking the last point that creates the line.
-# Line Styles  
-* Dash (default)  
+### Creating A Line  
+Click an available point and click another available point. This will create a line.  
+By default it will be Dashed line if no keyboard shortcut was used while clicking the last point that creates the line.
+### Line Styles  
+* Dashed (default)  
 
 **Use the following shortcuts while creating a line if another option other than “Dashed” is wanted:**
 * **Solid**:  Shift + Left mouse click
-* **Double Dash**:  Ctrl + Left mouse click
+* **Double Dashed**:  Ctrl + Left mouse click
 * **Double Solid**:  Shift + Ctrl + Left mouse click
-* **Solid and Dash**: (Selected after drawing a line in the line drop down menu)
+* **Solid and Dashed**: (Selected after drawing a line in the line drop down menu)
 
 * Stop Lines (default is Solid)
 
