@@ -7,13 +7,13 @@ ___
 #### [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
 ___
 #### [[Installation]]
-#### [[Basic Operation and Information]]
+#### [[Basic Operation & Information]]
 #### [[IMT Menu Panel]]
 #### [[Options Menu]]
 ___
-#### [[Keyboard and Mouse Shortcuts]]
+#### [[Keyboard & Mouse Shortcuts]]
 #### [[FAQ]]
-#### [[Video Guides and Tutorials]]
+#### [[Video Guides & Tutorials]]
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
