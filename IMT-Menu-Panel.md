@@ -7,6 +7,8 @@
 This shows all available To and From points for the selected intersection. The To and From points are automatically detected based on the lanes of the road.  
 * **[[Lines]]**
 This shows all lines and dashed lines created at the selected intersection.  
+* **[[Crosswalks]]**
+This shows all non-functioning crosswalks created by a user.
 * **[[Fillers]]**
 This shows all fillers created at the selected intersection.  
 * **[[Templates]]**
