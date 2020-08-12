@@ -13,8 +13,7 @@ ___
 ___
 #### [[Keyboard and Mouse Shortcuts]]
 #### [[FAQ]]
-#### Guides:
-* [[Video Guides and Tutorials]]
+#### [[Video Guides and Tutorials]]
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
