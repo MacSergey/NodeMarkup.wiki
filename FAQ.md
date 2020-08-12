@@ -9,3 +9,5 @@ ___
 ![image0](https://user-images.githubusercontent.com/61927430/89385836-76e36b00-d6bd-11ea-8c20-6c09e57db3e1.jpg)  
 _To fix it:  Review your rules (**starting with the rule that created the line to begin with**) and make sure the To / From points do not overlap._
 ___
+**Q. Why won't my [[Fillers]] curve around a corner?**  
+**A.** _See this [Common Filler Error](https://youtu.be/9rEn8KGUzhE)_
