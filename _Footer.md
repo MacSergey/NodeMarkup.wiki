@@ -1,1 +1,1 @@
-[[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]] | [Discord](https://discord.gg/rt36yYX) | [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
+| [[FAQ]] | [[Basic Operation and Information]] | [[Troubleshooting]] | [Discord](https://discord.gg/rt36yYX) | [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md) |
