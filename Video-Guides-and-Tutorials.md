@@ -1,3 +1,4 @@
+![Guide Image](https://i.imgur.com/DbXHAf4.png)
 # Video Guides and Tutorials
 ## [[Lines]]
 * [How to Change a Point's Offset](https://youtu.be/CCcv78CMGxE)
