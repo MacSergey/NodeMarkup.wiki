@@ -22,13 +22,13 @@ ___
 * Create customized [[Templates]] and set and change the default you wish to use for each style in each category.
 * 3 categories for different road marking scenarios each with a variety of styles to choose from.
 
-[[Lines]] | Stop Lines | [[Fillers]]
-:---: | :---: | :---:
-Dashed | Dashed | Stripes
-Double-Dashed | Double-Dashed | Grid
-Solid | Solid | Solid
-Double-Solid | Double-Solid | 
-Solid and Dashed |  | 
+[[Lines]] | Stop Lines | [[Crosswalks]] **(BETA)** | [[Fillers]]
+:---: | :---: | :---: | :---:
+Dashed | Dashed | Zebra **(BETA)** | Stripes
+Double-Dashed | Double-Dashed | Double-Zebra **(BETA)** | Grid
+Solid | Solid | Parallel Lines **(BETA)** | Solid
+Double-Solid | Double-Solid |  | Chevron **(BETA)**
+Solid and Dashed |  |  | 
 ___
 
 ![Questions](https://i.imgur.com/etP1bX0.png)  
