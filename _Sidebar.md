@@ -16,8 +16,8 @@ ___
      * [[Templates]]
 #### Options Menu
 * [[TBD]]
-* [[Keyboard and Mouse Shortcuts]]
 ___
+#### [[Keyboard and Mouse Shortcuts]]
 #### [[FAQ]]
 #### Guides:
 * TBD:
