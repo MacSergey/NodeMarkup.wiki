@@ -10,6 +10,7 @@ ___
 * IMT Menu Panel
      * [[Points]]
      * [[Lines]]
+     * [[Crosswalks]]
      * [[Fillers]]
      * [[Templates]]
 #### Options Menu
