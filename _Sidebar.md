@@ -8,7 +8,7 @@ ___
 ___
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
-* IMT Menu Panel
+* [[IMT Menu Panel]]
      * [[Points]]
      * [[Lines]]
      * [[Crosswalks]]
