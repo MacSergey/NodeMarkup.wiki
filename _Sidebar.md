@@ -9,8 +9,7 @@ ___
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
 * [[IMT Menu Panel]]
-#### Options Menu
-* [[TBD]]
+* [[Options Menu]]
 ___
 #### [[Keyboard and Mouse Shortcuts]]
 #### [[FAQ]]
