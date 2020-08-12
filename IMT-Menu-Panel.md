@@ -3,15 +3,15 @@
 
 ### There are 5 tabs
 (_Click link for more information on settings and/or how to create items_)
-* **[[Points]]**
+* **[[Points]]**  
 This shows all available To and From points for the selected intersection. The To and From points are automatically detected based on the lanes of the road.  
-* **[[Lines]]**
+* **[[Lines]]**  
 This shows all lines and dashed lines created at the selected intersection.  
-* **[[Crosswalks]] (BETA ONLY)**
+* **[[Crosswalks]] (BETA ONLY)**  
 This shows all non-functioning crosswalks created by a user.
-* **[[Fillers]]**
+* **[[Fillers]]**  
 This shows all fillers created at the selected intersection.  
-* **[[Templates]]**
+* **[[Templates]]**  
 This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
 
 [[Insert Screenshot]]
