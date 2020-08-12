@@ -9,11 +9,6 @@ ___
 #### [[Installation]]
 ####  [[Basic Operation and Information]]
 * [[IMT Menu Panel]]
-     * [[Points]]
-     * [[Lines]]
-     * [[Crosswalks]]
-     * [[Fillers]]
-     * [[Templates]]
 #### Options Menu
 * [[TBD]]
 ___
