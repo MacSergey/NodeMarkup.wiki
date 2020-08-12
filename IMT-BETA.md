@@ -3,20 +3,20 @@
 # Current Updates ⬇️   
 
 1.3.0.318
-Fix Crosswalks point offset value saved
-Added Parallel Lines Crosswalk
+* Fix Crosswalks point offset value saved
+* Added Parallel Lines Crosswalk
 
 1.3.0.315
-Added Double Zebra Crosswalk
+* Added Double Zebra Crosswalk
 
 1.3.0.313
-Adding Grouping for [[Templates]] by type and style
-Update Lines when change crosswalks
-Update localizes
+* Adding Grouping for [[Templates]] by type and style
+* Update Lines when change crosswalks
+* Update localizes
 
 1.3.0.294
-Fix nodes with roads without drive lanes (trains etc.)
-Update and fix to overlays
+* Fix nodes with roads without drive lanes (trains etc.)
+* Update and fix to overlays
 
 1.3.0.275
 * Added Lines grouping
