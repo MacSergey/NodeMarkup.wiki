@@ -17,7 +17,7 @@ Fix select item after create
 
 1.3.0.431
 * Added [[Points]] group overlay
-*      Added line and circle option for [[Points]] overlay in Option menu
+* Added line and circle option for [[Points]] overlay in Option menu
 
 1.3.0.375
 * Saved Solid and Dashed "solid center" property value
