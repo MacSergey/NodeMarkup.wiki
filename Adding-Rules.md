@@ -1,17 +1,13 @@
+# Rules
+* **Rules can only be added where two lines intersect.** If a line does not meet or intersect with a _different_ line then adding a rule will not be an option.
 * A single marking line can consist of several parts, or segments.  Each segment can be customized as its own individual line with its own style, color and offset (if an offset can be applied).
-
-* Rules can only be added where two lines intersect. If a line does not meet or intersect with a different line between its original start and end then no additional rules can be applied.
-
-* Once the above condition of intersecting lines is met you will see the "Add Rule" button appear in the right hand panel of the Lines tab (this will also apply to any lines the main line intersects with).  You will also be able to select the “From” and “To” fields in the first rule. 
-
-* To create additional rules simply click the "Add Rule" button and adjust the next rules properties. 
-
+* **Once the above condition of intersecting lines is met** you will see the "Add Rule" button appear in the right hand panel of the [[Lines]] tab (this will also apply to any lines the main line intersects with).  You will also be able to select the “From” and “To” fields in the first rule. (The first rule is the rule that created the line.)
+* To create additional rules simply click the "Add Rule" button and adjust the next rules properties.
 * Clicking Add Rule multiple times will give you multiple windows in the same panel for the same line.
-
-BIG NOTE:
-* If you have a line you wish to no longer use but it is needed because other lines are intersecting with it that have rules applied…  DO NOT DELETE IT!  This will delete all of your hard work for lines connected to it.
-
-* Instead, delete the RULES of the line you do not want to be seen in the Lines tab. You do this by pressing the X in the right hand corner for any and all rules even if there is only 1. Once the line does have rules and nothing but the “Add Rule” Button remains the line becomes invisible on the road but it will still be held as a placeholder in the left hand panel of the Lines tab.  The line can be highlighted on the road and should you choose to use the line again simply click "Add Rule" and set up the properties
+#### BIG NOTE:
+* _**DO NOT DELETE LINES**_ that you do not want but have intersecting lines that have rules applied to them requiring the line you don't want anymore! This will also delete all of the intersecting lines and all of your hard work.
+     * Instead, delete the **RULES** of the line you do not want to be seen in the [[Lines]] tab. You do this by pressing the X in the right hand corner for any and all rules. (Including the rule the created the line.) Once the line has an empty side panel and only the “Add Rule” Button remains, the line becomes _invisible_ on the intersection but it will still be held as a placeholder in the [[Lines]] tab.
+     * The line can be highlighted on the road and can be used again by simply click "Add Rule" and setting up the properties.
 
 Some FYI's about Rules:  
 "From" is the start of the customized segment. 
