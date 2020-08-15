@@ -14,7 +14,7 @@ ___
 * Pressing Escape while in the "Roads" menu will exit both IMT and the "Roads" menu.  
 ___  
 # How To Remove Markings  
-#### _⚠WARNING⚠: Deletions cannot be undone_
+#### _⚠WARNING⚠ Deletions cannot be undone_
 **Delete Any Individual Marking**  
 Click the X next to any Line, Filler or Template to delete it.  
 ![Detele Option pmg](https://user-images.githubusercontent.com/61927430/88997163-4316d880-d2ac-11ea-91a0-29ff4159df89.png)  
