@@ -30,4 +30,4 @@ Select the intersection Press Ctrl + Shift + D
 * Select `Delete markings from all intersections`  
 This will delete all markings from the entire map.
 _Warning: This action cannot be undone_
-#### [Creating Lines](https://github.com/MacSergey/NodeMarkup/wiki/IMT-Menu-Panel)
+# [How to Create Markings](https://github.com/MacSergey/NodeMarkup/wiki/IMT-Menu-Panel)
