@@ -11,7 +11,7 @@ ___
 # How To Exit
 * Right Clicking will back out of any current menu of IMT. This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
 * Pressing the button while in the "Roads" menu will exit the tool completely
-* Pressing Escape while in the "Roads" menu will exit the tool and Roads menu both.  
+* Pressing Escape while in the "Roads" menu will exit both IMT and the "Roads" menu.  
 ___  
 # How To Remove Markings  
 #### _NOTE: Deletions cannot be undone_
