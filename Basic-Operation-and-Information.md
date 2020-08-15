@@ -30,5 +30,3 @@ Select the intersection Press Ctrl + Shift + D
 * Select `Delete markings from all intersections`  
 This will delete all markings from the entire map.
 _Warning: This action cannot be undone_  
-
-[[Insert Screenshot]]
