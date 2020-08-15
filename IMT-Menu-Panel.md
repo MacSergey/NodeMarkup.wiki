@@ -1,6 +1,6 @@
 # The IMT Menu Panel
 ## The Menu Panel will open once an intersection has been selected for marking.
-
+### The Menu Panel is where all of a selected intersection's markings will be kept and will be able to be created and modified.
 ### There are 5 tabs
 (_Click link for more information on settings and/or how to create items_)
 * **[[Points]]**  
