@@ -7,7 +7,7 @@
 * Press Ctrl + Shift + F
 
 ___
-### Delete _ALL_ Markings from an Intersection
+### Delete _ALL_ Markings From An Intersection
 * Select the intersection then press Ctrl + Shift + D
 ___
 ### Points Menu Keyboard and Mouse Shortcuts  
