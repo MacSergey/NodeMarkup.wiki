@@ -9,10 +9,10 @@
      * Instead, delete the **RULES** of the line you do not want to be seen in the [[Lines]] tab. You do this by pressing the X in the right hand corner for any and all rules. (Including the rule the created the line.) Once the line has an empty side panel and only the “Add Rule” Button remains, the line becomes _invisible_ on the intersection but it will still be held as a placeholder in the [[Lines]] tab.
      * The line can be highlighted on the road and can be used again by simply click "Add Rule" and setting up the properties.
 
-Some FYI's about Rules:  
-"From" is the start of the customized segment. 
+## Some FYI's about Rules:  
+* "From" is the **start** of the customized segment. 
 
-"To" is the end of the customized segment.  
+* "To" is the **end** of the customized segment.  
 
 * A rule that overlaps another rule's To / From points will always overwrite the other rule causing it not to appear.  The bigger line always eats the smaller line...
 
