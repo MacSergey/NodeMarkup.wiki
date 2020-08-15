@@ -19,7 +19,7 @@
 ![image0](https://user-images.githubusercontent.com/61927430/89385836-76e36b00-d6bd-11ea-8c20-6c09e57db3e1.jpg)
 
 
-* When adding a rule the From and To fields are "Not Set" until you set them up where you want them 
+* When adding a rule the From and To fields are "Not Set" until you set them up where you want them.  This option can be changed to automatically fill with the first rule's From / To points by selecting the "Quick Rule Setup" in the Options menu.
 
 * Hovering your mouse over the From or To areas in the menu will show a small white dot on the road where the location of the From or To is located at on the line.
 
