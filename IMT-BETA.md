@@ -2,6 +2,29 @@
 
 # Current Updates ⬇️   
 
+1.3.0.455
+* Auto close color picker after copy/paste color
+
+1.3.0.454
+* Update UI design
+* Small UI fixes
+
+1.3.0.439
+Fix select item after create
+
+1.3.0.438
+* Fix scroll to item
+
+1.3.0.431
+* Added [[Points]] group overlay
+*      Added line and circle option for [[Points]] overlay in Option menu
+
+1.3.0.375
+* Saved Solid and Dashed "solid center" property value
+* Update grouping
+* Update overlays
+* [[Crosswalks]] line can set rules
+
 1.3.0.318
 * Fix Crosswalks point offset value saved
 * Added Parallel Lines Crosswalk
