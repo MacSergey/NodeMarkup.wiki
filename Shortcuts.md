@@ -5,19 +5,14 @@
 #### To activate [[Fillers]] menu instead of [[Lines]]:  
 * Press and **hold** the Alt key (can be released after first point is selected)
 * Press Ctrl + Shift + F
-___
-### Keyboard shortcuts _after_ selecting a "From" or "Starting" point to create a line:  
-* **Solid**:  Shift + Left mouse click
-* **Double Dashed**:  Ctrl + Left mouse click
-* **Double Solid**:  Shift + Ctrl + Left mouse click  
-_(Dashed is the default option so just click and draw. Sold and Dash option needs to be selected from the drop down after a line is drawn)_
+
 ___
 ### Delete _ALL_ Markings from an Intersection
-Select the intersection then press Ctrl + Shift + D
+* Select the intersection then press Ctrl + Shift + D
 ___
 ### Points Menu Keyboard and Mouse Shortcuts  
-**Selecting a point**
-* Shift + Click on the desired point (automatically takes you to [[Points]] tab and selects the point selected  
+**Selecting a point**  
+* Shift + Click on the desired point (automatically takes you to [[Points]] tab and selects the point selected
 
 **Change Offset**  
 * Ctrl + Click and dragging point to desired location
@@ -30,6 +25,12 @@ ___
 
 
 ### Lines Menu Keyboard and Mouse Shortcuts  
+___
+### Keyboard shortcuts _after_ selecting a "From" or "Starting" point to create a line:  
+* **Solid**:  Shift + Left mouse click
+* **Double Dashed**:  Ctrl + Left mouse click
+* **Double Solid**:  Shift + Ctrl + Left mouse click  
+_(Dashed is the default option so just click and draw. Sold and Dash option needs to be selected from the drop down after a line is drawn)_
 ### Fillers Menu Keyboard and Mouse Shortcuts  
 ### Templates Keyboard and Mouse Shortcuts  
 
