@@ -1,8 +1,8 @@
 # Keyboard and Mouse Shortcuts List
 ## _**All shortcuts listed are the defaults**_  
 
-### To activate IMT outside of the "Roads" menu:  Ctrl + L  
-### To activate [[Fillers]] menu instead of [[Lines]]:  
+#### To activate IMT outside of the "Roads" menu:  Ctrl + L  
+#### To activate [[Fillers]] menu instead of [[Lines]]:  
 * Press and **hold** the Alt key (can be released after first point is selected)
 * Press Ctrl + Shift + F
 ___
