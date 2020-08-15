@@ -12,6 +12,4 @@ This shows all non-functioning crosswalks created by a user.
 * **[[Fillers]]**  
 This shows all fillers created at the selected intersection.  
 * **[[Templates]]**  
-This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.  
-
-[[Insert Screenshot]]
+This shows all Line and Filler templates created by a user.  It also shows which templates have set as defaults for of the Line and Filler styles.
