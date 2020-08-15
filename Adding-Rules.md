@@ -5,7 +5,7 @@
 * To create additional rules simply click the "Add Rule" button and adjust the next rules properties.
 * Clicking Add Rule multiple times will give you multiple windows in the same panel for the same line.
 #### BIG NOTE:
-* _**DO NOT DELETE LINES**_ that you do not want but have intersecting lines that have rules applied to them requiring the line you don't want anymore! This will also delete all of the intersecting lines and all of your hard work.
+* _**DO NOT DELETE LINES**_ that you do not want but have intersecting lines that have rules applied to them requiring the line you don't want anymore! This will also delete all of the _intersecting_ lines and all of your hard work.
      * Instead, delete the **RULES** of the line you do not want to be seen in the [[Lines]] tab. You do this by pressing the X in the right hand corner for any and all rules. (Including the rule the created the line.) Once the line has an empty side panel and only the “Add Rule” Button remains, the line becomes _invisible_ on the intersection but it will still be held as a placeholder in the [[Lines]] tab.
      * The line can be highlighted on the road and can be used again by simply click "Add Rule" and setting up the properties.
 
