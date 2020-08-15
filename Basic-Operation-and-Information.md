@@ -6,7 +6,7 @@
 * Click the unique button under the Road Toolbox  
 ![UniqueButton](https://user-images.githubusercontent.com/61927430/88870667-2ce91980-d1d3-11ea-898a-f4f3893fe24a.png)  
 
-After choosing your preferred method above; highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It!.)  Once selected the menu panel will open.  
+After choosing your preferred method above; highlight and click the intersection you want to mark. (Just like selecting road nodes in Move It.)  Once selected the menu panel will open.  
 ___  
 # How To Exit
 * Right Clicking will back out of any current menu of IMT. This allows you to select another intersection without needing to reopen the tool each time. However right clicking a second time without selecting another intersection will exit the tool completely.
