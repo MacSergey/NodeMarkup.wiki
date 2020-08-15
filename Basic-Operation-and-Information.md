@@ -29,4 +29,5 @@ Select the intersection Press Ctrl + Shift + D
 * Open the Options menu for Intersection Marking Tool  
 * Select `Delete markings from all intersections`  
 This will delete all markings from the entire map.
-_Warning: This action cannot be undone_`
+_Warning: This action cannot be undone_
+#### [Creating Lines]
