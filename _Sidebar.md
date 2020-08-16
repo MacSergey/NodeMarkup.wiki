@@ -1,4 +1,4 @@
-![IMT_logo_X_round SideBar](https://user-images.githubusercontent.com/61927430/90324490-b2d3c700-df2c-11ea-9df8-06e01624a9b6.png)
+![IMT_logo_X_round](https://user-images.githubusercontent.com/61927430/90324500-d3038600-df2c-11ea-9e64-66706078bab9.png)
 # This Wiki is still under construction.
 **[[Red]] links do not work.**  
 _TBD = To Be Decided_
