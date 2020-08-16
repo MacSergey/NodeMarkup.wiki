@@ -1,5 +1,6 @@
 ![Guide Image](https://i.imgur.com/fLJOia5.png)
 ## [[Lines]]
+* [Creating Lines](https://youtu.be/hKsJQcGpixw)
 * [How to Change a Point's Offset](https://youtu.be/CCcv78CMGxE)
 * [[Adding Rules]]
 ## [[Fillers]]
