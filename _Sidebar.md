@@ -11,7 +11,7 @@ ___
 #### [[IMT Menu Panel]]
 #### [[Options Menu]]
 ___
-#### [[Shortcuts]]
+#### [[Keyboard Shortcuts List]]
 #### [[FAQ]]
 #### [[Videos and Guides]]
 #### [[Troubleshooting]]
