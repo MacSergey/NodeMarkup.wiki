@@ -34,7 +34,5 @@ ___
 
 ![Questions](https://i.imgur.com/etP1bX0.png)  
 ### See sidebar for Documentation, Guides, FAQ, Information on Releases and more.
-___
-
-![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
-![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)![image](https://user-images.githubusercontent.com/61927430/89973622-063cd100-dc1e-11ea-922d-7db502409bee.png)![Thankyou](https://i.imgur.com/TE7eFOo.png)
+https://i.imgur.com/brSVGL2.png[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
+https://i.imgur.com/brSVGL2.png![Thankyou](https://i.imgur.com/TE7eFOo.png)
