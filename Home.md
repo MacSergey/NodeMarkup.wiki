@@ -34,5 +34,5 @@ ___
 
 ![Questions](https://i.imgur.com/etP1bX0.png)  
 ### See sidebar for Documentation, Guides, FAQ, Information on Releases and more.
-https://i.imgur.com/brSVGL2.png[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
-https://i.imgur.com/brSVGL2.png![Thankyou](https://i.imgur.com/TE7eFOo.png)
+![white blank](https://i.imgur.com/brSVGL2.png)[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
+![white blank](https://i.imgur.com/brSVGL2.png)![Thankyou](https://i.imgur.com/TE7eFOo.png)
