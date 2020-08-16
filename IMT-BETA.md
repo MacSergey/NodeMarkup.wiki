@@ -3,7 +3,7 @@
 # Current Updates ⬇️   
 
 1.3.0.466
-* MoveIt integration dependents update
+* Move It integration dependency update
 
 1.3.0.455
 * Auto close color picker after copy/paste color
