@@ -6,7 +6,7 @@
 _To fix it:  Review your rules (**starting with the rule that created the line to begin with**) and make sure the To / From points do not overlap._
 ___
 ### **Q. Why can't I see the lines from further away?**  
-**A.** _Change the rendering distance in the options menu to your liking._  
+**A.** _Change the rendering distance in the Options menu._  
 ___
-### **Q. Why won't my [[Fillers]] curve around a corner?**  
+### **Q. Why won't my [[Fillers]] curve around corners?**  
 **A.** _See this [Common Filler Error](https://youtu.be/9rEn8KGUzhE)_
