@@ -2,7 +2,7 @@
 
 # Version 1.2.1 Release ⬇️  
 
-Update: Jul 30 @ 1:46am
+Update: Jul 30
 * Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux.
 * Added "Double Solid" and "Double Dashed" Stop Line styles.
 * Added Italian and Portuguese translations.
