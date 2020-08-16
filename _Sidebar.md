@@ -16,8 +16,6 @@ ___
 #### [[Troubleshooting]]
 ___
 #### [[Info On Released Updates]]
-* [[IMT Stable]]
-* [[IMT BETA]]
 #### [[Planned Updates]]
 ___
 #### Miscellaneous:
