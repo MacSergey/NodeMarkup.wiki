@@ -10,7 +10,7 @@ By default it will be Dashed line if no keyboard shortcut was used while clickin
 * **Solid**:  Shift + Left mouse click
 * **Double Dashed**:  Ctrl + Left mouse click
 * **Double Solid**:  Shift + Ctrl + Left mouse click
-* **Solid and Dashed**: (Selected after drawing a line in the line drop down menu)
+* **Solid and Dashed**: (Selected after drawing a line in the line drop-down menu)
 ___
 ### Stop Line Styles
 * **Solid** (default)
