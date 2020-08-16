@@ -1,7 +1,7 @@
 # The IMT Menu Panel
 ## The Menu Panel will open once an intersection has been selected for marking.
 ### The Menu Panel is where all of a selected intersection's markings will be kept and will be able to be created and modified.
-### There are 5 tabs
+### Available Tabs
 (_Click link for more information on settings and/or how to create items_)
 * **[[Points]]**  
 This shows all available To and From points for the selected intersection. The To and From points are automatically detected based on the lanes of the road.  
