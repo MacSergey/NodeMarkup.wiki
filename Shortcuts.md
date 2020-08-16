@@ -10,7 +10,7 @@ ___
 ### Delete _ALL_ Markings From An Intersection
 * Select the intersection then press Ctrl + Shift + D
 ___
-### Points Menu Keyboard and Mouse Shortcuts  
+### [[Points]] Menu Keyboard and Mouse Shortcuts  
 **Selecting a point**  
 * Shift + Click on the desired point (automatically takes you to [[Points]] tab and selects the point selected
 
@@ -24,7 +24,7 @@ ___
 
 
 
-### Lines Menu Keyboard and Mouse Shortcuts  
+### [[Lines]] Menu Keyboard and Mouse Shortcuts  
 ___
 #### Keyboard shortcuts _after_ selecting a "From" or "Starting" point to create a line:  
 * **Solid**:  Shift + Left mouse click
@@ -32,6 +32,6 @@ ___
 * **Double Solid**:  Shift + Ctrl + Left mouse click  
 _(Dashed is the default option so just click and draw. Sold and Dash option needs to be selected from the drop down after a line is drawn)_
 ___
-### Fillers Menu Keyboard and Mouse Shortcuts  
-### Templates Keyboard and Mouse Shortcuts  
+### [[Fillers]] Menu Keyboard and Mouse Shortcuts  
+### [[Templates]] Keyboard and Mouse Shortcuts  
 
