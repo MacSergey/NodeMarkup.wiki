@@ -32,7 +32,7 @@ Double-Solid | Double-Solid |  | Chevron **(BETA)**
 Solid and Dashed |  |  | 
 ___
 
-![white blank](https://i.imgur.com/brSVGL2.png?1)https://i.imgur.com/brSVGL2.png?1![Questions](https://i.imgur.com/etP1bX0.png)  
+![white blank](https://i.imgur.com/brSVGL2.png?1)https://i.imgur.com/brSVGL2.png?1)![Questions](https://i.imgur.com/etP1bX0.png)  
 ### See sidebar for Documentation, Guides, FAQ, Information on Releases and more.
 ___
 ![white blank](https://i.imgur.com/brSVGL2.png?1)[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)  
