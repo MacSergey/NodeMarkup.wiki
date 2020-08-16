@@ -1,4 +1,4 @@
-# [How To Install Intersection Marking Tool]
+# [How To Install Intersection Marking Tool](https://github.com/MacSergey/NodeMarkup/wiki/Installation)
 # How To Open
 * Use the default keyboard shortcut ****Ctrl + L**** (This is re-mappable if needed in the Options menu)
      #### Or
