@@ -2,6 +2,12 @@
 
 # Current Updates ⬇️   
 
+1.3.0.473
+* Fix delete/add rules available
+
+1.3.0.472
+* Fix text fields
+
 1.3.0.466
 * Move It integration dependency update
 
