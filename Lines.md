@@ -17,4 +17,4 @@ By default it will be Dashed line if no keyboard shortcut was used while clickin
 
 By default all lines are colored white and are dashed. The line style and color of each mark can be customized and configured in the Lines tab so don’t worry if you start off with all dashes the first time  Adjust End Points to line up with the original road lines Should you require precision, there is an “Offset” option for each end point. To adjust this do one of the following: Select the point in the “Points” panel Or press Shift while clicking the desired end point. Change the number in the offset by typing or using your middle mouse button to scroll numbers up or down.
 
-[[Adding Rules]]
+# [[Adding Rules]]
