@@ -30,7 +30,7 @@ ___
 * **Solid**:  Shift + Left mouse click
 * **Double Dashed**:  Ctrl + Left mouse click
 * **Double Solid**:  Shift + Ctrl + Left mouse click  
-_(Dashed is the default option so just click and draw. Sold and Dash option needs to be selected from the drop down after a line is drawn)_
+_(Dashed is the default option so just click and draw. Solid and Dashed option needs to be selected from the drop down after a line is drawn)_
 ___
 ### [[Fillers]] Menu Keyboard and Mouse Shortcuts  
 ### [[Templates]] Keyboard and Mouse Shortcuts  
