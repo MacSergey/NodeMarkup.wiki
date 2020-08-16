@@ -16,18 +16,20 @@ ___
 # How To Remove Markings  
 #### _⚠WARNING: Deletions cannot be undone⚠_
 **Delete Any Individual Marking**  
-Click the X next to any Line, Filler or Template to delete it.  
+* Click the X next to any Line, Filler or Template to delete it.  
 ![Detele Option pmg](https://user-images.githubusercontent.com/61927430/88997163-4316d880-d2ac-11ea-91a0-29ff4159df89.png)  
 
-**Alternate way to delete individual [[Lines]]**  
-     Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn [[RED]] warning you it will be deleted once the end point is clicked. 
+**Alternate way to Delete Individual [[Lines]]**  
+* Click the start point of a line already created and click the end point it goes to. Once it is connected the line outline will turn [[RED]] warning you it will be deleted once the end point is clicked. 
 
-**Delete _ALL_ Markings from an Intersection**  
-Select the intersection Press Ctrl + Shift + D  
+**Delete _ALL_ Markings From An Intersection**  
+* Select the intersection Press Ctrl + Shift + D  
 
-**If you are really desperate to start over**
+**If you are really desperate to start over**  
+_⚠Warning: This action cannot be undone⚠_
 * Open the Options menu for Intersection Marking Tool  
-* Select `Delete markings from all intersections`  
+* Select: `Delete markings from all intersections`  
 This will delete all markings from the entire map.
-_Warning: This action cannot be undone_
-# [How to Create Markings](https://github.com/MacSergey/NodeMarkup/wiki/IMT-Menu-Panel)
+
+# How to Create Markings
+## See [[IMT Menu Panel]]
