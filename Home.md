@@ -20,7 +20,7 @@ ___
 * A variety of [[Supported Languages]].
 * **ALL MARKING OPTIONS** can be colored with either a color palette or RGBA color numbers and sliders.
 * Create customized [[Templates]] and change the default for each style in each category.
-* Three (_BETA has 4_) categories for different road marking scenarios each with a variety of styles to choose from.
+* Three categories (_BETA has 4_) for different road marking scenarios each with a variety of styles to choose from.
 * _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).
 
 [[Lines]] | Stop Lines | [[Crosswalks]] **(BETA)** | [[Fillers]]
