@@ -3,8 +3,11 @@
 ## First and Foremost
 ### There are two versions, [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403&tscn=1596559684) and [BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=2159934925).  
 ### Please make sure you only have **ONE** of them subscribed (not just disabled).  If you have both subscribed they **will** conflict.  
-#### Do the following:
-* [**Read** the Frequently Asked Questions](./FAQ)
+#### Most issues have been determined to be user error so please do the following:
+* **Review** the area in the [[IMT Menu Panel]] you are having issues with
+* **Read** the [Frequently Asked Questions](./FAQ)
+* **Review** all [[Videos and Guides]] 
+#### If that does not assist you then please do the following:
 * **Check** IMT [[Incompatible Mods]] list  
 * **Check** [[Known Issues and Bugs]]  
 * Make sure all your mods are updated and **not** on the [Cities Skylines Broken & Incompatible Mods List](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview) 
