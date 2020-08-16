@@ -7,7 +7,7 @@
 
 * [Harmony 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402) is required for the mod to work.
 
-* You can move and adjust the intersection with [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) and will not need to redraw your lines.  They automatically redraw themselves.
+* You can move and adjust the intersection with [Move It](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) and will not need to redraw your lines.  They automatically redraw themselves.
 
 * There is no impact to Game Limits since the markings are not considered objects by the game.
 
