@@ -6,7 +6,7 @@ ___
 ___
 #### [Suggestion Box](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=Player+Requested+Features&template=feature_request.md)
 ___
-#### [[Basic Operation and Information]]
+#### ![IMT_logo_X_round SideBar](https://user-images.githubusercontent.com/61927430/90324443-40fb7d80-df2c-11ea-80d4-b0f0b8aa94c5.png) [[Basic Operation and Information]]
 #### [[IMT Menu Panel]]
 #### [[Options Menu]]
 ___
