@@ -1,5 +1,5 @@
 # Lines Tab
-## This tab shows all lines created by a user at an intersection.  This will be empty if none have been created.
+## This tab shows all lines created by a user at an intersection and will be empty if none have been created.
 ### Creating A Line
 Click an available point and click another available point. This will create a line.
 By default it will be Dashed line if no keyboard shortcut was used while clicking the last point that creates the line.
