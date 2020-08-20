@@ -3,7 +3,7 @@
 # Current Updates ⬇️   
 
 1.3.0.569
-* Fixed [[Rules]] update
+* Fixed [Rules](https://github.com/MacSergey/NodeMarkup/wiki/Adding-Rules) update
 
 1.3.0.565
 * Some fixes
@@ -33,11 +33,11 @@
 * Added Ladder [[Crosswalks]] style
 
 1.3.0.535
-* Zebra and Double Zebra updated. now follow borders
+* Zebra and Double Zebra updated.  They will now follow borders
 
 1.3.0.533
 * [[Crosswalks]] follow borders
-* This update will remove all existing [[Crosswalks]] styles (Templates will remain)
+* This update will remove all existing [[Crosswalks]] styles ([[Templates]] will remain)
 * Only Solid line style is drawn yet
 
 1.3.0.515
@@ -45,7 +45,7 @@
 * Optimized dividing lines into parts
 
 1.3.0.512
-* Fix shortcuts
+* Fixed shortcuts
 
 1.3.0.507
 * The height of the group row in the list is increased
@@ -54,16 +54,16 @@
 * Some fixes
 
 1.3.0.498
-* Added [[Crosswalks]] border. You can set the line that will be the [[Crosswalks]] border (right and left)
-* Selecting the [[Crosswalks]] border as a [[Rules]] point.
+* Added [[Crosswalks]] border. You can set the line that will be the crosswalk border (right and left)
+* Crosswalk border can now be selected as a [Rules](https://github.com/MacSergey/NodeMarkup/wiki/Adding-Rules) point
 
 1.3.0.492
 * Nothing new
-* Rewritten a lot of code
+* Rewritten quite a bit of code
 * High probability of errors
 
 1.3.0.473
-* Fixed delete/add rules available
+* Fixed delete/add [Rules](https://github.com/MacSergey/NodeMarkup/wiki/Adding-Rules) available
 
 1.3.0.472
 * Fixed text fields
@@ -72,17 +72,17 @@
 * Move It integration dependency update
 
 1.3.0.455
-* Auto close color picker after selecting copy/paste color
+* Auto-close color picker after selecting copy/paste color
 
 1.3.0.454
 * Update UI design
 * Small UI fixes
 
 1.3.0.439
-Fix select item after create
+Fixed select item after create
 
 1.3.0.438
-* Fix scroll to item
+* Fixed scroll to item
 
 1.3.0.431
 * Added [[Points]] group overlay
@@ -95,15 +95,15 @@ Fix select item after create
 * [[Crosswalks]] line can set rules
 
 1.3.0.318
-* Fix Crosswalks point offset value saved
-* Added Parallel Lines Crosswalk
+* Fixed [[Crosswalks]] point offset value saved
+* Added Parallel Lines [[Crosswalks]] style
 
 1.3.0.315
-* Added Double Zebra Crosswalk
+* Added Double Zebra [[Crosswalks]] style
 
 1.3.0.313
 * Adding Grouping for [[Templates]] by type and style
-* Update Lines when change crosswalks
+* Update lines when change crosswalks
 * Update localizes
 
 1.3.0.294
