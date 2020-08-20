@@ -3,59 +3,59 @@
 # Current Updates ⬇️   
 
 1.3.0.569
-* Fix rules update
+* Fixed [[Rules]] update
 
 1.3.0.565
 * Some fixes
 
 1.3.0.560
-* Returned the ability to create crosswalk from any point
+* Returned the ability to create [[Crosswalks]] from any point
 
 1.3.0.557
-* Fix some errors
+* Fixed some errors
 
 1.3.0.550
 * Early access features are blocked for testing
 
 1.3.0.543
-* Added Solid crosswalk style
+* Added Solid [[Crosswalks]] style
 
 1.3.0.539
-* Added Crosswalk overlay as filler
+* Added [[Crosswalks]] overlay as a filler
 * Some fixes
 
 1.3.0.538
-* Fix crosswalk and lines create error
-* Added empty templates message in select template menu
+* Fixed [[Crosswalks]] and [[Lines]] create error
+* Added empty template message in [[Templates]] menu
 
 1.3.0.537
-* Added Double Dashed crosswalk style
-* Added Ladder crosswalk style
+* Added Double Dashed [[Crosswalks]] style
+* Added Ladder [[Crosswalks]] style
 
 1.3.0.535
-* Zebra and Double Zebra updated. now they follow borders
+* Zebra and Double Zebra updated. now follow borders
 
 1.3.0.533
-* Crosswalk follow borders
-* This update will remove all existing crosswalk styles (Templates will remain)
-* Only Solid solid style is drawn yet
+* [[Crosswalks]] follow borders
+* This update will remove all existing [[Crosswalks]] styles (Templates will remain)
+* Only Solid line style is drawn yet
 
 1.3.0.515
 * Fixed little line breaks
 * Optimized dividing lines into parts
 
 1.3.0.512
-Fix shortcuts
+* Fix shortcuts
 
 1.3.0.507
 * The height of the group row in the list is increased
-* Shift + Click on node while in Points tab to create crosswalks
-* Ctrl + Click to edit point
+* Shift + Click on node while in Points tab to create [[Crosswalks]]
+* Ctrl + Click to edit [[Points]]
 * Some fixes
 
 1.3.0.498
-* Added crosswalk border. You can set the line that will crosswalk border (right and left)
-* Selecting the crosswalk border as a rule point.
+* Added [[Crosswalks]] border. You can set the line that will be the [[Crosswalks]] border (right and left)
+* Selecting the [[Crosswalks]] border as a [[Rules]] point.
 
 1.3.0.492
 * Nothing new
@@ -63,16 +63,16 @@ Fix shortcuts
 * High probability of errors
 
 1.3.0.473
-* Fix delete/add rules available
+* Fixed delete/add rules available
 
 1.3.0.472
-* Fix text fields
+* Fixed text fields
 
 1.3.0.466
 * Move It integration dependency update
 
 1.3.0.455
-* Auto close color picker after copy/paste color
+* Auto close color picker after selecting copy/paste color
 
 1.3.0.454
 * Update UI design
