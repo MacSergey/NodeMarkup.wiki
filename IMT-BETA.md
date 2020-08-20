@@ -2,6 +2,66 @@
 
 # Current Updates ⬇️   
 
+1.3.0.569
+* Fix rules update
+
+1.3.0.565
+* Some fixes
+
+1.3.0.560
+* Returned the ability to create crosswalk from any point
+
+1.3.0.557
+* Fix some errors
+
+1.3.0.550
+* Early access features are blocked for testing
+
+1.3.0.543
+* Added Solid crosswalk style
+
+1.3.0.539
+* Added Crosswalk overlay as filler
+* Some fixes
+
+1.3.0.538
+* Fix crosswalk and lines create error
+* Added empty templates message in select template menu
+
+1.3.0.537
+* Added Double Dashed crosswalk style
+* Added Ladder crosswalk style
+
+1.3.0.535
+* Zebra and Double Zebra updated. now they follow borders
+
+1.3.0.533
+* Crosswalk follow borders
+* This update will remove all existing crosswalk styles (Templates will remain)
+* Only Solid solid style is drawn yet
+
+1.3.0.515
+* Fixed little line breaks
+* Optimized dividing lines into parts
+
+1.3.0.512
+Fix shortcuts
+
+1.3.0.507
+* The height of the group row in the list is increased
+* Shift + Click on node while in Points tab to create crosswalks
+* Ctrl + Click to edit point
+* Some fixes
+
+1.3.0.498
+* Added crosswalk border. You can set the line that will crosswalk border (right and left)
+* Selecting the crosswalk border as a rule point.
+
+1.3.0.492
+* Nothing new
+* Rewritten a lot of code
+* High probability of errors
+
 1.3.0.473
 * Fix delete/add rules available
 
