@@ -1,10 +1,13 @@
 # Keyboard and Mouse Shortcuts List
 ## _**All shortcuts listed are the defaults**_  
 
-#### To activate IMT outside of the "Roads" menu:  Ctrl + L  
+#### To activate IMT outside of the "Roads" menu
+* Ctrl + L  
 #### To activate [[Fillers]] menu instead of [[Lines]]:  
 * Press and **hold** the Alt key (can be released after first point is selected)
 * Press Ctrl + Shift + F
+#### To activate [[Crosswalks]] creation
+* Press and _hold_ Shift and then select any oblong, instead of circular, point
 
 ___
 ### Delete _ALL_ Markings From An Intersection
@@ -13,6 +16,7 @@ ___
 ### [[Points]] Menu Keyboard and Mouse Shortcuts  
 **Selecting a point**  
 * Shift + Click on the desired point (automatically takes you to [[Points]] tab and selects the point selected
+* Ctrl + Click to edit a point
 
 **Change Offset**  
 * Ctrl + Click and dragging point to desired location
