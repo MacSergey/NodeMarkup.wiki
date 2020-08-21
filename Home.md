@@ -32,5 +32,4 @@ Double-Solid | Double-Solid | Zebra | Chevron
 Solid and Dashed |  | Double Zebra  | 
 Perpendicular |  | Ladder  | 
 ___
-
-![white blank](https://i.imgur.com/brSVGL2.png?1)[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)
+![PayPal Button](https://i.imgur.com/VTO6bGD.png)![Patreon Button](https://i.imgur.com/ENBnTJm.png)
