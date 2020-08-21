@@ -3,7 +3,7 @@
 * Zebra
 * Double-Zebra
 * Parallel Line
-* Dashed Parallel Line
+* Parallel Dashed Line
 * Solid
 * Double-Dashed
 * Ladder
