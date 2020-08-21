@@ -20,5 +20,7 @@ ___
 #### [[Planned Updates]]
 ___
 #### [[Miscellaneous]]
+
+___
 [![Discord Button](https://i.imgur.com/dhXQ3CK.png?1)](https://discord.gg/rt36yYX)
 ___
