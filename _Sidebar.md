@@ -2,7 +2,6 @@
 
 # This Wiki is still under construction.
 **[[Red]] links do not work.**  
-_TBD = To Be Decided_
 ___
 #### [Home](https://github.com/MacSergey/NodeMarkup/wiki)
 ___
