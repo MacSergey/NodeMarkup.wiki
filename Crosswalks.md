@@ -2,8 +2,8 @@
 # **BETA ONLY**
 * Zebra
 * Double-Zebra
-* Parallel Line
-* Parallel Dashed Line
+* Parallel Solid
+* Parallel Dashed
 * Solid
 * Double-Dashed
 * Ladder
