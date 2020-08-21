@@ -23,7 +23,7 @@ ___
 * Three categories (_BETA has 4_) for different road marking scenarios each with a variety of styles to choose from.
 * _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).
 
-[[Lines]] | Stop Lines | [[Crosswalks]] | [[Fillers]]
+[[Lines]] | [Stop Lines](https://github.com/MacSergey/NodeMarkup/wiki/Lines) | [[Crosswalks]] | [[Fillers]]
 :---: | :---: | :---: | :---:
 Dashed | Dashed | Parallel Solid | Stripes
 Double-Dashed | Double-Dashed | Parallel Dashed | Grid
