@@ -20,7 +20,7 @@ ___
 * **Double Solid**:  Shift + Ctrl + Left mouse click
 * **Double Dashed**:  Ctrl + Left mouse click
 
-![Stop Line Examples](https://i.imgur.com/PYUyQwm.png)
+![Stop Line Examples](https://i.imgur.com/PYUyQwm.png?2)
 ___
 ## FYIs About Lines
 * By default all lines are colored a white-gray and are Dashed
