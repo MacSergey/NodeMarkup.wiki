@@ -15,6 +15,4 @@
 * General
 * [Share A Screenshot](./Share-screenshots)
 * [Share Your Log](./How-to-Share-Your-Log-From-Cities-Skylines)
-* [Report an Issue/Bug](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=NEW+ISSUE&template=bug_report.md) 
-
-![under_constructionA](https://user-images.githubusercontent.com/61927430/88620275-ce992b00-d05a-11ea-90cb-f14597c63e37.gif)
+* [Report an Issue/Bug](https://github.com/MacSergey/NodeMarkup/issues/new?assignees=&labels=NEW+ISSUE&template=bug_report.md)
