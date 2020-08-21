@@ -20,8 +20,7 @@ ___
 * A variety of [[Supported Languages]].
 * **ALL MARKING OPTIONS** can be colored with either a color palette or RGBA color numbers and sliders.
 * Create customized [[Templates]] and change the default for each style in each category.
-* Three categories (_BETA has 4_) for different road marking scenarios each with a variety of styles to choose from.
-* _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).  
+* Four categories for different road marking scenarios each with a variety of styles to choose from.
 
 [[Lines]] | [Stop Lines](https://github.com/MacSergey/NodeMarkup/wiki/Lines) | [[Crosswalks]] | [[Fillers]]
 :---: | :---: | :---: | :---:
