@@ -1,4 +1,5 @@
-![IMT_logo_X_round](https://user-images.githubusercontent.com/61927430/90324500-d3038600-df2c-11ea-9e64-66706078bab9.png)
+[![IMT_logo_X_round](https://user-images.githubusercontent.com/61927430/90324500-d3038600-df2c-11ea-9e64-66706078bab9.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
+
 # This Wiki is still under construction.
 **[[Red]] links do not work.**  
 _TBD = To Be Decided_
