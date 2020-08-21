@@ -21,7 +21,7 @@ ___
 * **ALL MARKING OPTIONS** can be colored with either a color palette or RGBA color numbers and sliders.
 * Create customized [[Templates]] and change the default for each style in each category.
 * Three categories (_BETA has 4_) for different road marking scenarios each with a variety of styles to choose from.
-* _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).
+* _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).  
 
 [[Lines]] | [Stop Lines](https://github.com/MacSergey/NodeMarkup/wiki/Lines) | [[Crosswalks]] | [[Fillers]]
 :---: | :---: | :---: | :---:
@@ -32,4 +32,5 @@ Double-Solid | Double-Solid | Zebra | Chevron
 Solid and Dashed |  | Double Zebra  | 
 Perpendicular |  | Ladder  | 
 ___
+
 ![white blank](https://i.imgur.com/brSVGL2.png?1)[![PayPal](https://i.imgur.com/GZQMeDr.png)](https://www.paypal.me/macsergey)[![Patreon](https://i.imgur.com/FQtIjk4.png)](https://www.patreon.com/MacSergey)
