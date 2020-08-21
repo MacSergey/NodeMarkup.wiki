@@ -26,5 +26,5 @@ Solid and Dashed |  | Double Zebra  |
 Perpendicular |  | Ladder  | 
 ___
 
-[![DIscord Button](https://i.imgur.com/h4Knvl6.png)](https://i.imgur.com/dhXQ3CK.png)  
+![White Blank](https://i.imgur.com/brSVGL2.png?3)![Discord Button](https://i.imgur.com/dhXQ3CK.png?1)  
 ![White Blank](https://i.imgur.com/brSVGL2.png?3)![PayPal Button](https://i.imgur.com/VTO6bGD.png)![Patreon Button](https://i.imgur.com/ENBnTJm.png)
