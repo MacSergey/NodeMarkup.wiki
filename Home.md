@@ -23,13 +23,14 @@ ___
 * Three categories (_BETA has 4_) for different road marking scenarios each with a variety of styles to choose from.
 * _BETA includes:_ Early Access options for Patreons, Perpendicular lines, Non-functioning Crosswalks, [[Templates]] and [[Lines]] grouping options, bug fixes, and translation updates. (See [[Info On Released Updates]]).
 
-[[Lines]] | Stop Lines | [[Crosswalks]] **(BETA)** | [[Fillers]]
+[[Lines]] | Stop Lines | [[Crosswalks]] | [[Fillers]]
 :---: | :---: | :---: | :---:
-Dashed | Dashed | Zebra **(BETA)** | Stripes
-Double-Dashed | Double-Dashed | Double-Zebra **(BETA)** | Grid
-Solid | Solid | Parallel Lines **(BETA)** | Solid
-Double-Solid | Double-Solid |  | Chevron **(BETA)**
-Solid and Dashed |  |  | 
+Dashed | Dashed | Parallel Solid | Stripes
+Double-Dashed | Double-Dashed | Parallel Dashed | Grid
+Solid | Solid | Solid | Solid
+Double-Solid | Double-Solid | Zebra | Chevron
+Solid and Dashed |  | Double Zebra  | 
+Perpendicular |  | Ladder  | 
 ___
 #### See sidebar for Documentation, Guides, FAQ, Information on Releases and more.
 ___
