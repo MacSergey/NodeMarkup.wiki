@@ -1,8 +1,25 @@
 [![IMT_logo_X](https://user-images.githubusercontent.com/61927430/88661136-42582980-d095-11ea-8ac3-6018c91af0bc.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403)
 
+# Version 1.3 Release ⬇️  
+
+* Added Early Access (EA) to new features. Some features will only be available to Patreons for a certain time. They will become available to everyone later on.  By becoming a Patreon, you will be  supporting the development of the mod at the current speed.
+* (EA) Added new filler style - Chevron (<<<<<)
+* Added [[Crosswalks]] - Press and hold Shift to create - Current available styles: "Existing crosswalk", (EA) Zebra, (EA) Double Zebra, (EA) Parallel Solid, (EA) Parallel Dashed, (EA) Ladder, (EA) Solid
+* (EA) Added perpendicular lines. These lines don't have second point, they are generated as a straight line from one point. To create perpendicular line, pull the line in the opposite direction from the intersection.
+- (EA) Added the ability to copy/paste style of lines, fillers, and crosswalks.
+- Added ability to sort lines and templates by styles and types. You can modify and disable the function in the settings.
+- Updated template selection menu.
+- Added grouping of nearby points for easier selection. There are two types of grouping available: in a circle and in a line. You can pick the type or disable the function in the settings.
+- Added indication of conflicting rules.
+- Added the ability to center a solid line in the "Solid & Dashed" style.
+- Changed how to begin editing a point. Now you need to click on the point while holding Ctrl.
+- Added the ability to select tool's language different from the game language.
+- Added Finnish language
+
 # Version 1.2.1 Release ⬇️  
 
 Update: Jul 30
+
 * Fix hold Alt, Ctrl and Shift buttons on Mac OS and Linux.
 * Added "Double Solid" and "Double Dashed" Stop Line styles.
 * Added Italian and Portuguese translations.
