@@ -1,2 +1,1 @@
-* `Chevron Filler - Added to Beta 1.3`
-* `Non-functioning pedestrian crosswalks - Added to Beta 1.3`
+All planned updates have been released with Version 1.3
