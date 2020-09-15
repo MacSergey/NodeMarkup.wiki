@@ -1,4 +1,4 @@
-# Rules
+# Adding Rules
 * **Rules can only be added where two lines intersect.** If a line does not meet or intersect with a _different_ line then adding a rule will not be an option.
 * A single marking line can consist of several parts, or segments.  Each segment can be customized as its own individual line with its own style, color and offset (if an offset can be applied).
 * **Once the above condition of intersecting lines is met** you will see the "Add Rule" button appear in the right hand panel of the [[Lines]] tab (this will also apply to any lines the main line intersects with).  You will also be able to select the “From” and “To” fields in the first rule. (The first rule is the rule that created the line.)
