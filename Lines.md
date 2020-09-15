@@ -28,4 +28,4 @@ ___
 * See [[Templates]] for how to change the default of each Line and Stop Line style
 * See [[Points]] for how to make To and From points align with the original road markings
 * Double Dashed, Double Solid, Solid and Dashed have additional offset options to adjust how close the lines are together to match the original road.
-# [[Adding Rules]]
+# [[Rules]]
